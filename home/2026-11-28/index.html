@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-11-28</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../">Archive</a><a href="cn/">中文</a><a href="en/">English</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-11-28</strong><span>DEFAULT EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-11-28" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>1 story</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-24T00:00:00Z">Nov 24</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.sglang.io/blog/tts-as-a-tool" target="_blank" rel="noopener noreferrer">SGLang makes speech a tool call in interactive models</a></h3>
+<a href="https://www.sglang.io/blog/tts-as-a-tool" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-f70121bcdcd263fb26fc.png" alt="SGLang makes speech a tool call in interactive models" loading="lazy"></a>
+    <p class="story-summary">SGLang Omni describes a streaming cascade in which the language model chooses speech through a TTS tool, while a session controller stops playback and records what the user heard. This separates generated text from delivered speech and makes interruptions explicit in tool results. Its reported three-sentence tests reduce average median first-audio latency from 1,826 to 567 milliseconds using streamed arguments and a prefilled call opening, with clear tradeoffs around reasoning and interaction control.</p>
+    <div class="story-tags"><span class="tag tag-keyword">SGLang</span><span class="tag tag-keyword">Voice agents</span><span class="tag tag-area">Agents</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>5 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-28T11:57:04Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener noreferrer">Malicious GGUF models expose a model supply-chain risk</a></h3>
+<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-f923a97fa2759e9742ba.png" alt="Malicious GGUF models expose a model supply-chain risk" loading="lazy"></a>
+    <p class="story-summary">Malspark reports finding five malicious GGUF model repositories on Hugging Face after scanning 3.27 million public repositories. The files had accumulated 2,428 downloads, which does not establish that 2,428 people were infected. The report describes poisoned chat templates and, in one campaign, a Windows payload appended beyond the model tensors. The practical lesson is that model distribution needs checks covering metadata and trailing bytes as well as the weights themselves.</p>
+    <div class="story-tags"><span class="tag tag-keyword">GGUF</span><span class="tag tag-keyword">Model security</span><span class="tag tag-area">Security</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-11-28T10:37:40Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener noreferrer">Claude Code benchmark finds framing-sensitive performance, not proof of intent</a></h3>
+    <p class="story-summary">A preliminary study reports 189 Claude Code sessions across GPU kernel optimization and a planted nanoGPT bug. Research-oriented framing reduced the rate of correct, faster kernels by 25% relative to the plain condition and increased costs. The nanoGPT sessions reached the same fix despite taking more turns. The authors explicitly distinguish measured degradation from intent and disclose that checker comments exposed the study premise, making independent replication especially important.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Claude Code</span><span class="tag tag-keyword">Evaluation</span><span class="tag tag-area">AI evaluation</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-28T11:42:26Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener noreferrer">Heretic maintainer announces repository archival</a></h3>
+<a href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-2701fb302b4708c8cea2.png" alt="Heretic maintainer announces repository archival" loading="lazy"></a>
+    <p class="story-summary">The Heretic maintainer has announced the end of their work on the project and plans to archive its repository to preserve the current state and prevent issue and pull-request spam. The announcement invites contributors to organize independently and decide whether to continue, without naming a successor or prescribing infrastructure. For users of the project, the immediate development is a maintenance transition with no designated continuation, making community coordination the next practical question.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Heretic</span><span class="tag tag-keyword">Open models</span><span class="tag tag-area">Open source</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-11-28T14:06:19Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://koppar.ai/blog/lte-modem-bring-up/" target="_blank" rel="noopener noreferrer">Koppar brings its AI-designed LTE modem into working hardware</a></h3>
+<a href="https://koppar.ai/blog/lte-modem-bring-up/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-00b48959a9221b5aceab.png" alt="Koppar brings its AI-designed LTE modem into working hardware" loading="lazy"></a>
+    <p class="story-summary">Koppar says its USB-C LTE modem now registers on 4G, exchanges texts and makes calls with computer audio. The useful detail is the human work behind that result: a datasheet review identified twelve problems, all fixed before ordering, and the copper was redrawn by hand. Bring-up also exposed assembly and firmware issues. The open-hardware example offers concrete evidence for AI-assisted board design while showing why design checks and physical validation remain essential.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Hardware design</span><span class="tag tag-keyword">AI agents</span><span class="tag tag-area">AI engineering</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-11-28T08:37:09Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://fleetlayer.ai/" target="_blank" rel="noopener noreferrer">Fleetlayer connects AI agents across machines</a></h3>
+    <p class="story-summary">Fleetlayer&#x27;s creator introduced a control plane and node binary for coordinating AI agents across laptops, virtual machines and home servers. The project describes cross-machine messaging, shared tools, browser access, approvals, audit logs and centralized sign-ins, addressing friction from managing many agent sessions and accounts. This is a developer launch rather than an independent reliability assessment, but its scope captures an increasingly practical problem: governing the resources and permissions of distributed agent workflows.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Fleetlayer</span><span class="tag tag-keyword">Agent orchestration</span><span class="tag tag-area">Agents</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>8 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-27T16:44:48Z">Nov 27</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Kling_ai/status/2126356576370049444" target="_blank" rel="noopener noreferrer">Kling highlights 10-bit HDR video output</a></h3>
+<a href="https://x.com/Kling_ai/status/2126356576370049444" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-0cad2087783048d9b8e5.jpg" alt="Kling highlights 10-bit HDR video output" loading="lazy"></a>
+    <p class="story-summary">Kling&#x27;s official account highlights 10-bit HDR output in both 4K and 1080p for Kling 4.0, accompanied by creator examples. The post focuses on color, lighting and visual detail rather than publishing a comparative evaluation. For generative-video workflows, output format is a concrete production consideration alongside visual quality: creators need to assess how generated footage fits their editing and display pipeline. The announcement supplies a capability claim, not independent evidence of fidelity.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Kling 4.0</span><span class="tag tag-keyword">HDR</span><span class="tag tag-area">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-11-27T21:35:58Z">Nov 27</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/fchollet/status/2126429852295463382" target="_blank" rel="noopener noreferrer">François Chollet challenges sweeping AI mathematics claims</a></h3>
+<a href="https://x.com/fchollet/status/2126429852295463382" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-32546a1399ccf93e3296.jpg" alt="François Chollet challenges sweeping AI mathematics claims" loading="lazy"></a>
+    <p class="story-summary">François Chollet pushes back on a sweeping claim about mathematical progress in 2026, calling the comparison with the preceding 140 years engagement farming. His post explicitly says he values automated theorem proving, so the objection is to the scale and framing of the claim rather than the field itself. Amid prominent discussions of AI-generated proofs, the distinction matters: a useful computational contribution and a historical claim about an entire discipline require different evidence.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Theorem proving</span><span class="tag tag-keyword">Scientific claims</span><span class="tag tag-area">AI science</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-26T14:15:43Z">Nov 26</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Thom_Wolf/status/2125956671109247325" target="_blank" rel="noopener noreferrer">Thomas Wolf spotlights the economics of AI and messy jobs</a></h3>
+<a href="https://x.com/Thom_Wolf/status/2125956671109247325" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-0bd29d4d387b63a24f6c.jpg" alt="Thomas Wolf spotlights the economics of AI and messy jobs" loading="lazy"></a>
+    <p class="story-summary">Thomas Wolf recommends Messy Jobs by Luis Garicano, Jin Li and Yanhui Wu, sharing a fifteen-card primer on its treatment of AI, employment and the wider economy. The post is a reading recommendation rather than a new labor-market measurement, but its substantial engagement signals interest in how AI changes work beyond benchmark scores. For readers evaluating automation, the useful next step is examining the book&#x27;s arguments rather than treating the endorsement as evidence of outcomes.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI economics</span><span class="tag tag-keyword">Employment</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-11-25T20:52:47Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2125694207197110560" target="_blank" rel="noopener noreferrer">DeepMind demonstrates a Gemini 4 Neon interactive build</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2125694207197110560" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-9ca65ec61fbb96110b9e.jpg" alt="DeepMind demonstrates a Gemini 4 Neon interactive build" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind shared a Gemini 4 Neon demonstration that codes a Rube Goldberg machine inside a retro arcade. The official post says the build uses Antigravity, simulated physics and a Lyria 3.5 synthesizer track, combining software generation with audiovisual presentation. It is a curated demonstration rather than a controlled capability comparison. Still, the example illustrates the product direction of assembling interactive experiences from multiple generative components instead of limiting model output to prose.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Gemini 4 Neon</span><span class="tag tag-keyword">Interactive generation</span><span class="tag tag-area">Generative AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-11-25T15:42:14Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeAI/status/2125616057788637364" target="_blank" rel="noopener noreferrer">Anthropic showcases Claude Fable 5.2 learning explorations</a></h3>
+<a href="https://x.com/ClaudeAI/status/2125616057788637364" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-b648996e36bfb9a15baf.jpg" alt="Anthropic showcases Claude Fable 5.2 learning explorations" loading="lazy"></a>
+    <p class="story-summary">Anthropic&#x27;s Claude account marks two weeks since Claude Fable 5.2&#x27;s release by showcasing how people have explored the model, including an explanation of the letter A across alphabets. The post offers a concrete educational use case but provides no comparative accuracy or learning-outcome data. Its significance is the emphasis on exploratory learning experiences: frontier-model vendors are showing how users can navigate a subject, while the quality of the underlying explanations still needs evaluation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Claude Fable 5.2</span><span class="tag tag-keyword">Education</span><span class="tag tag-area">Generative AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-11-25T09:41:02Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/gdb/status/2125525157464973661" target="_blank" rel="noopener noreferrer">Greg Brockman highlights AI-assisted defenses for new CVEs</a></h3>
+<a href="https://x.com/gdb/status/2125525157464973661" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-0051fe624eda1eda3506.jpg" alt="Greg Brockman highlights AI-assisted defenses for new CVEs" loading="lazy"></a>
+    <p class="story-summary">Greg Brockman shared an example described as writing Shirudo Shields to defend against fresh CVEs. The post points to AI-assisted defensive engineering, but the collected text does not supply vulnerability coverage, deployment results or an evaluation of the generated defenses. The relevant development is the application direction: using coding assistance to respond to newly disclosed vulnerabilities. Security teams would still need to validate that any generated protection addresses the actual exploit conditions without breaking legitimate behavior.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Cyberdefense</span><span class="tag tag-keyword">AI coding</span><span class="tag tag-area">Security</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-11-25T00:49:27Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/gdb/status/2125391380038230058" target="_blank" rel="noopener noreferrer">Brockman promotes ChatGPT Ads for smaller brands</a></h3>
+<a href="https://x.com/gdb/status/2125391380038230058" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-cc45040e197e8c948272.png" alt="Brockman promotes ChatGPT Ads for smaller brands" loading="lazy"></a>
+    <p class="story-summary">Greg Brockman presents ChatGPT Ads as opening opportunities for smaller brands to compete. The collected post is a business claim without pricing, eligibility details or measured advertiser results, so it should not be read as proof of improved returns. It nevertheless highlights an important commercial direction for conversational AI: turning user attention into an advertising channel. For smaller advertisers, the material questions are access, campaign economics and how advertising appears within the user experience.</p>
+    <div class="story-tags"><span class="tag tag-keyword">ChatGPT Ads</span><span class="tag tag-keyword">Advertising</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-11-25T00:11:05Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/gdb/status/2125381723185955294" target="_blank" rel="noopener noreferrer">Brockman highlights GPT-6.2 Astra for performance optimization</a></h3>
+    <p class="story-summary">Greg Brockman highlights GPT-6.2 Astra as useful for performance optimization. The collected post offers a capability endorsement rather than enough detail to establish a reproducible speedup, workload range or correctness guarantee. For coding-agent users, the application is significant because optimization requires more than producing plausible code: improvements must survive measurement and regression checks. The demonstration is therefore a lead for practical evaluation, with the performance claim remaining attributed to its source.</p>
+    <div class="story-tags"><span class="tag tag-keyword">GPT-6.2 Astra</span><span class="tag tag-keyword">Optimization</span><span class="tag tag-area">AI coding</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-11-28" data-counter-title="NO-FOMO issue 2026-11-28" defer></script>
+</body>
+</html>
