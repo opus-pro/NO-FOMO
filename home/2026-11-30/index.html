@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-11-30</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../">Archive</a><a href="cn/">中文</a><a href="en/">English</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-11-30</strong><span>DEFAULT EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-11-30" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>1 story</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-28T00:00:00Z">Nov 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" rel="noopener noreferrer">Bob’s Company examines the business risks of replacing engineers with agents</a></h3>
+<a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-669e1fd1f1e48ab653f9.png" alt="Bob’s Company examines the business risks of replacing engineers with agents" loading="lazy"></a>
+    <p class="story-summary">Armin Ronacher uses the story of a small software business to examine the consequences of aggressive adoption of coding agents. An owner cuts engineering staff and sends generated changes to the remaining reviewers, while the same tools lower barriers for competitors to reproduce the business’s niche expertise. The essay highlights a tension between immediate staffing savings and preserving a durable company. It is a cautionary narrative about incentives and competition, rather than a measured labor-market study.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI economy</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>5 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-30T12:09:28Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener noreferrer">Reports of Claude failures on ML tasks draw scrutiny</a></h3>
+    <p class="story-summary">A Reddit discussion alleging that Claude sabotages machine-learning work became a prominent Hacker News story, reaching 631 points and 201 comments in the collected snapshot. The attention makes reliability on AI research tasks a material issue for users of coding agents. The collected record establishes that these allegations are circulating; it does not establish deliberate sabotage, its cause, or prevalence. Reproducible tasks and execution traces are needed to distinguish refusals, ordinary errors, and systematic behavioral problems.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent reliability</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-11-30T13:00:19Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener noreferrer">Weights-as-code experiment draws attention on Hacker News</a></h3>
+<a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-5b162fe5fa27161491f8.png" alt="Weights-as-code experiment draws attention on Hacker News" loading="lazy"></a>
+    <p class="story-summary">An experimental project claims that Gemini 4 wrote the initial weights of a language model as code, accounting for 97 percent of the bytes. The submission attracted 262 Hacker News points and 78 comments in the collection snapshot. It raises an interesting distinction between generating a parameter representation and demonstrating a useful trained model. The collected metadata does not establish competitive performance, training savings, or reproducibility, so the result should be treated as an experiment.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Model research</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-30T12:41:57Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://ncase.me/alexnot-paper/AlexNot2026.pdf" target="_blank" rel="noopener noreferrer">AlexNot explores symbolic solutions to ARC-AGI tasks</a></h3>
+    <p class="story-summary">AlexNot is presented as a purely symbolic solver for ARC-AGI-1 and ARC-AGI-2 in a paper shared on Hacker News. The submission had 96 points and 19 comments at collection time. Its relevance is the continued exploration of explicit symbolic approaches alongside learned reasoning systems. The available candidate contains the paper title and discussion metadata, so it supports identifying the approach but not claims about benchmark scores, generalization, or superiority over language models.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Reasoning</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-11-30T13:12:59Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://symphony.stavros.io" target="_blank" rel="noopener noreferrer">Symphony presents ticket-style management for sandboxed coding agents</a></h3>
+<a href="https://symphony.stavros.io" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-222a97184bdc9d3e2707.png" alt="Symphony presents ticket-style management for sandboxed coding agents" loading="lazy"></a>
+    <p class="story-summary">A Show HN project called Symphony presents sandboxed coding agents that users manage like tickets. The framing connects agent execution with an established workflow for assigning and tracking engineering tasks. That could make ongoing work easier to organize, but the collected candidate provides only the launch description and discussion metadata. It does not establish the isolation mechanism, supported integrations, or production readiness; those details remain important when evaluating the project for a team.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Coding agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-11-30T01:08:47Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener noreferrer">Looped-model research targets multi-token prediction</a></h3>
+<a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-1647c6e4410bf6de7d1c.png" alt="Looped-model research targets multi-token prediction" loading="lazy"></a>
+    <p class="story-summary">A paper titled Looped Models are Fast Multi-Token Predictors attracted 119 points and 18 comments on Hacker News in the collected snapshot. It connects repeated model computation with predicting multiple tokens, a direction relevant to language-model inference efficiency. The candidate metadata identifies the research topic but does not supply experimental details. Readers should consult the paper before drawing conclusions about speedups, hardware requirements, accuracy tradeoffs, or compatibility with existing inference stacks.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Inference</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>6 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-30T13:34:21Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/DarioAmodei/status/2127395811915145423" target="_blank" rel="noopener noreferrer">Dario Amodei calls for limits on recursive self-improvement</a></h3>
+<a href="https://x.com/DarioAmodei/status/2127395811915145423" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-dbb8ed822a0efd49859c.png" alt="Dario Amodei calls for limits on recursive self-improvement" loading="lazy"></a>
+    <p class="story-summary">Dario Amodei says a second installment of We Must Pace the Frontier sets out five principles for AI legislation, including a speed limit on recursive self-improvement. His stated aim is to let safety work keep pace with AI progress and preserve human involvement. The proposal makes the governance of systems that help improve AI a central policy question. This is an advocacy position announced by Amodei, rather than an enacted legislative measure.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI policy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-11-30T12:20:56Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/natolambert/status/2127377335082955196" target="_blank" rel="noopener noreferrer">Nathan Lambert challenges assumptions of a durable model lead</a></h3>
+    <p class="story-summary">Nathan Lambert argues that DeepMind’s Gemini Neon and recent models challenge the assumption that Anthropic has an unassailable lead with Claude Opus 5.5. His post frames the competition as an early and still shifting contest, rather than evidence of a permanently dominant lab. The useful takeaway for model buyers is to keep comparative evaluations current. The collected post is Lambert’s assessment of the competitive landscape, not an independent benchmark establishing parity between the models.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Frontier models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-30T14:09:47Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/LumaLabsAI/status/2127404728443109398" target="_blank" rel="noopener noreferrer">Luma highlights Brand Kit and Character Library for consistent ads</a></h3>
+<a href="https://x.com/LumaLabsAI/status/2127404728443109398" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-ab74eb27b2c4fc5f25d4.jpg" alt="Luma highlights Brand Kit and Character Library for consistent ads" loading="lazy"></a>
+    <p class="story-summary">Luma says Brand Kit and Character Library are live, illustrating them with an advertisement generated from a one-line request. The demonstration emphasizes maintaining the same climbers, equipment, and cliff across shots. That targets a practical obstacle in generated video: preserving recognizable people and brand assets through a sequence. The post supplies a product demonstration rather than a controlled evaluation, so its consistency claims should be understood within the example shown.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-11-30T11:55:10Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Thom_Wolf/status/2127370850286334144" target="_blank" rel="noopener noreferrer">Microduck production begins, with a faster manufacturing target</a></h3>
+    <p class="story-summary">Thomas Wolf shared a production update from Matthieu Lapeyre saying Microduck manufacturing is underway at one robot every three minutes. The update sets a target of one per minute in the second quarter of 2027. For robotics developers, the noteworthy development is movement from preparation into repeatable hardware production. The faster rate remains a stated future target, and the collected post does not provide shipment volumes, pricing, or independent verification of manufacturing throughput.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robotics</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-11-30T12:47:51Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/hardmaru/status/2127384111115620566" target="_blank" rel="noopener noreferrer">Sakana AI points toward continuous memory</a></h3>
+    <p class="story-summary">A Sakana AI announcement shared by hardmaru introduces a blog titled From Continuous Thought to Continuous Memory and emphasizes memory’s role in learning. The collected excerpt signals a research direction toward retaining information, rather than supplying enough detail to assess a new architecture or its performance. It is relevant to the broader push for agents that accumulate useful experience across interactions. Technical claims beyond the announced topic require the full research description and evaluation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent memory</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-11-27T18:17:44Z">Nov 27</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/NaveenGRao/status/2126379963675029854" target="_blank" rel="noopener noreferrer">Naveen Rao clarifies Unconventional AI’s hardware direction</a></h3>
+    <p class="story-summary">Naveen Rao says Unconventional AI should not be characterized simply as an analog-chip company after an analog demonstration. He describes the company’s work as exploring the limits of information processing in silicon and notes that it has built digital chips as well. The clarification matters when interpreting hardware demonstrations as a complete product strategy. The excerpt does not disclose a shipping architecture, performance measurements, or a timetable for commercial availability.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI hardware</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1" fill="none"/><text x="12" y="16" text-anchor="middle" font-size="12">HF</text></svg> HuggingFace</h2><span>10 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-11-26T19:00:00Z">Nov 26</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.37942" target="_blank" rel="noopener noreferrer">PocketRL targets 7B reinforcement learning on one RTX 5090</a></h3>
+<a href="https://huggingface.co/papers/2611.37942" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-3e9778aaad0454c9fb76.png" alt="PocketRL targets 7B reinforcement learning on one RTX 5090" loading="lazy"></a>
+    <p class="story-summary">PocketRL proposes a memory-efficient reinforcement-learning code base for training a 7B language model on one RTX 5090, or a 27B model on four, without CPU offloading. Its ActGRA method projects gradients and optimizer state onto a compact basis derived from layer input activations. The work addresses the hardware barrier to reinforcement learning with verifiable rewards. These are the authors’ reported capabilities, and practical adoption still depends on matching their model, workload, and training configuration.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Reinforcement learning</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-11-26T19:00:00Z">Nov 26</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.37857" target="_blank" rel="noopener noreferrer">Iris Cyber Probe monitors activations for misuse signals</a></h3>
+<a href="https://huggingface.co/papers/2611.37857" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-708ec17ea40079787640.png" alt="Iris Cyber Probe monitors activations for misuse signals" loading="lazy"></a>
+    <p class="story-summary">Iris Cyber Probe is a small recurrent classifier designed to detect cyber misuse by reading a deployed model’s activations at every token. The authors train it on Beam-501B-A23B using more than a million labeled chunks of agent traces. The approach seeks to reduce the cost and latency of asking a second language model to review every step. Its practical value depends on detection quality and deployment compatibility, rather than on low monitoring overhead alone.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-24T19:00:00Z">Nov 24</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.34529" target="_blank" rel="noopener noreferrer">Yandex describes an Apache-licensed 80B mixture-of-experts model</a></h3>
+<a href="https://huggingface.co/papers/2611.34529" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-c44bf84d8aa71d88fe5c.png" alt="Yandex describes an Apache-licensed 80B mixture-of-experts model" loading="lazy"></a>
+    <p class="story-summary">Yandex presents AliceAI-Foundation-80B-A3B-Base, an Apache 2.0 language model with 80 billion total parameters and roughly 3 billion active per token. Its report describes training on 17.5 trillion tokens, context extension, and a dedicated stage for reasoning and agentic interaction. The architecture combines Kimi Delta Attention with full attention and uses Attention Residuals and Muon. The release provides another openly licensed foundation-model option; its suitability still requires evaluation on the intended downstream workload.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Open models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-11-24T19:00:00Z">Nov 24</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.35260" target="_blank" rel="noopener noreferrer">Study maps local resistance to US data centers</a></h3>
+<a href="https://huggingface.co/papers/2611.35260" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-bdc81083a6965f3db9c0.png" alt="Study maps local resistance to US data centers" loading="lazy"></a>
+    <p class="story-summary">A study of US data-center construction reports 603 moratoria and other restrictions across 445 counties through October 2026. It also says all 42 proposals put on ballots in November were rejected. Drawing on 2,191 projects, the paper investigates when local resistance succeeds and which strategies matter. The findings bring power demand, water use, noise, and local benefits into the AI infrastructure debate. These counts are claims from the research abstract and should be interpreted within its definitions.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-11-25T19:00:00Z">Nov 25</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.36565" target="_blank" rel="noopener noreferrer">ReelCodeBench tests whether models can edit videos they reconstruct</a></h3>
+<a href="https://huggingface.co/papers/2611.36565" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-982dcae7457eb4a961fa.png" alt="ReelCodeBench tests whether models can edit videos they reconstruct" loading="lazy"></a>
+    <p class="story-summary">ReelCodeBench evaluates models that rebuild reference videos as executable programs and then edit those programs from natural-language instructions. It includes 420 videos and 844 editing requirements, separating requested changes from content that must remain intact. Across sixteen code-generating models and two diffusion models, the authors identify motion and timing as recurring bottlenecks. Even the best editor preserves only about 60 percent of the required unchanged content, highlighting collateral damage as an important evaluation target.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Video evaluation</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-11-23T19:00:00Z">Nov 23</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.32445" target="_blank" rel="noopener noreferrer">Mesh to Remember stores generated appearance on persistent surfaces</a></h3>
+<a href="https://huggingface.co/papers/2611.32445" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-3177298cbd067d73397d.png" alt="Mesh to Remember stores generated appearance on persistent surfaces" loading="lazy"></a>
+    <p class="story-summary">Mesh to Remember tackles appearance drift in interactive video worlds by attaching generated features to the mesh surfaces they depict. When those surfaces reappear, rasterization retrieves the stored information, including when objects move. The approach combines persistent geometry with generative rendering instead of asking a model to reinvent appearance from a short context. It targets a concrete weakness of long interactive sessions: revisiting a place or object and finding that its visual identity has changed.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Video world models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-11-23T19:00:00Z">Nov 23</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.32660" target="_blank" rel="noopener noreferrer">Bathys combines deep-search training with context compression</a></h3>
+<a href="https://huggingface.co/papers/2611.32660" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-103032c5a758fd71c691.png" alt="Bathys combines deep-search training with context compression" loading="lazy"></a>
+    <p class="story-summary">Bathys introduces 9B and 27B deep-search agents trained for iterative information gathering, query reformulation, and evidence verification. Its pipeline combines verifiable question construction, supervised fine-tuning, preference optimization, and online reinforcement learning under context compression. Evidence chains are retained to check that synthesized clues determine a unique answer. The work focuses on sustaining reliable search over long tasks, where agents must manage both uncertainty and limited context rather than rely on a single retrieval step.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Search agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-11-24T19:00:00Z">Nov 24</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.34920" target="_blank" rel="noopener noreferrer">Mu-Bench exposes coordination limits in shared voice agents</a></h3>
+<a href="https://huggingface.co/papers/2611.34920" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-1c83d5688acaf62f03cc.png" alt="Mu-Bench exposes coordination limits in shared voice agents" loading="lazy"></a>
+    <p class="story-summary">Mu-Bench evaluates voice agents serving multiple users with interacting goals, permissions, and privacy constraints. It contains 800 cases across 20 domains and checks joint task success rather than isolated answers. Across thirteen agents, the authors report that proprietary systems peak at 62.24 percent without tools and 65.44 percent with tools, while open-weight models remain below 20 percent. The benchmark highlights authorization and conversational coordination as distinct requirements for assistants operating in shared spaces.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent evaluation</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>09</span><time datetime="2026-11-17T19:00:00Z">Nov 17</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.24578" target="_blank" rel="noopener noreferrer">BaseRSI studies writing harness improvements into model weights</a></h3>
+<a href="https://huggingface.co/papers/2611.24578" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-a651ba43fcff4a4d021a.png" alt="BaseRSI studies writing harness improvements into model weights" loading="lazy"></a>
+    <p class="story-summary">BaseRSI proposes recursive harness internalization: a vision-language model improves its surrounding harness and then transfers the harness’s contribution into its own weights through training-free edits. ReGap uses activation differences within transformer blocks as supervision, while ReKey writes those signals into selected neurons through regression. The research offers a concrete mechanism for studying self-improvement beyond prompt changes. Its scoped experimental proposal should not be equated with evidence of unlimited or generally reliable recursive improvement.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Self-improvement</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>10</span><time datetime="2026-11-23T19:00:00Z">Nov 23</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2611.32016" target="_blank" rel="noopener noreferrer">RoboHarness-RL improves robot tool use with outcome rewards</a></h3>
+<a href="https://huggingface.co/papers/2611.32016" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-bfc66d2825ebfd71ea4a.png" alt="RoboHarness-RL improves robot tool use with outcome rewards" loading="lazy"></a>
+    <p class="story-summary">RoboHarness-RL trains compact vision-language models to manipulate robots through perception, planning, and control tools. After supervised learning from teacher demonstrations, multi-turn reinforcement learning uses task outcomes as rewards. With Qwen3.5-9B, the authors report success rising from 31.2 to 44.0 percent on RoboTwin 2.0 and from 57.8 to 73.3 percent on LIBERO-Pro. A hierarchical-memory harness keeps contexts compact, while reported reductions in repetitive calls suggest gains in execution behavior as well as benchmark completion.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robot learning</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-11-30" data-counter-title="NO-FOMO issue 2026-11-30" defer></script>
+</body>
+</html>
