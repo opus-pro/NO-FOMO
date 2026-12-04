@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-12-04</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../">Archive</a><a href="cn/">中文</a><a href="en/">English</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-12-04</strong><span>DEFAULT EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-12-04" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>3 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-02T00:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Eight technology companies back post-quantum migration</a></h3>
+<a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-f059aa0bec0fcff542c0.jpg" alt="Eight technology companies back post-quantum migration" loading="lazy"></a>
+    <p class="story-summary">Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the transition to post-quantum cryptography. Anthropic&#x27;s accompanying official post supports U.S. government guidance urging organizations to migrate toward standardized algorithms. The coordinated position is a material security development across the AI and cloud ecosystem. It should not be read as proof that existing encryption has already been broken; the statement concerns preparation and migration.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Security</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-04T04:01:50Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna" target="_blank" rel="noopener noreferrer">AWS silicon and Ergo feature in re:Invent analysis</a></h3>
+<a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-7a02f286fd5c698625fb.jpg" alt="AWS silicon and Ergo feature in re:Invent analysis" loading="lazy"></a>
+    <p class="story-summary">SemiAnalysis&#x27;s re:Invent wrap-up examines Amazon&#x27;s expanding silicon portfolio and entry into lower-latency AI infrastructure. The article identifies Trainium3SR, Trainium4, Graviton5, and Ergo as central topics. Together, they point to competition spanning hardware and models rather than a single accelerator announcement. The collected description does not provide comparative benchmarks or detailed availability, so the edition treats this as an infrastructure analysis to read, not verified evidence of performance or cost leadership.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-03T12:00:00Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener noreferrer">OpenAI explains three approaches to measuring alignment</a></h3>
+<a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-945434b71ed25cba0649.png" alt="OpenAI explains three approaches to measuring alignment" loading="lazy"></a>
+    <p class="story-summary">OpenAI describes how it measures alignment through static evaluations, monitoring during training and deployment, and adversarial auditing. The article explicitly discusses what each approach can reveal and where it falls short. That framing is useful for teams assessing safety claims, because evidence from a fixed test suite answers different questions from live monitoring or targeted attempts to find failures. The publication is a methodological explanation, not a claim that alignment can be certified by one score.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>4 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-04T13:52:04Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener noreferrer">OpenAI revenue concerns trigger a tech sell-off</a></h3>
+<a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-68f4b49f73f6460864de.jpg" alt="OpenAI revenue concerns trigger a tech sell-off" loading="lazy"></a>
+    <p class="story-summary">The Guardian reports that fears over OpenAI missing revenue targets prompted a technology stock sell-off. The story makes the economics of frontier AI a central issue for today&#x27;s edition, alongside model launches and infrastructure investment. The collected headline establishes the reported market reaction, but does not provide financial statements or confirm the size of any revenue shortfall. Readers should distinguish reported concerns from independently verified company results.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-04T02:12:12Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B draws strong developer interest</a></h3>
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-33d32cb8ff8fc324f1f0.png" alt="Qwen4-35B-A3B draws strong developer interest" loading="lazy"></a>
+    <p class="story-summary">Qwen&#x27;s official Qwen4-35B-A3B model page led the relevant Hacker News discussion, with 875 points at collection time. Separately, Sebastian Raschka highlighted its hybrid design: Gated DeltaNet in 30 of 40 layers, with Qwen Sparse Attention in the remaining ten. This makes the release notable for both open-model competition and architecture efficiency. The available collection does not establish independent benchmark results, so popularity should not be mistaken for validated performance leadership.</p>
+    <div class="story-tags"><span class="tag tag-keyword">LLMs</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-04T00:55:48Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://drawsolve.com/blog/building-with-ai" target="_blank" rel="noopener noreferrer">A solo engineer describes rebuilding a physics engine with coding agents</a></h3>
+<a href="https://drawsolve.com/blog/building-with-ai" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-3c4ec0070dced673a117.png" alt="A solo engineer describes rebuilding a physics engine with coding agents" loading="lazy"></a>
+    <p class="story-summary">A hardware engineer&#x27;s account of building Drawsolve attracted 764 Hacker News points. The author says coding agents formulate symbolic residual equations while a separate deterministic solver handles mathematics and goal-seeking. Across more than a thousand sessions, newer models reportedly enabled an 89-step pipeline to shrink to fifteen steps and removed roughly 100,000 lines of code. It is a useful practitioner case study of architectural boundaries, with outcomes reported by the builder rather than independently audited.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-04T13:35:38Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/" target="_blank" rel="noopener noreferrer">Cloud billing complaint highlights the limits of AI cost alerts</a></h3>
+    <p class="story-summary">A user complaint shared on Hacker News alleges that a Google Cloud AI billing alert expected within twenty minutes arrived ten hours late, leading to a disputed bill of roughly $76,000 and collections activity. This is an allegation from a customer post, not an independently established account of Google&#x27;s actions. It nevertheless highlights a practical distinction for AI operators: spending notifications are not necessarily hard spending limits or automatic workload shutdown controls.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Infrastructure</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>8 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-04T02:06:55Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2128672364518887798" target="_blank" rel="noopener noreferrer">Google rolls Gemini 4 Neon into Search globally</a></h3>
+<a href="https://x.com/Google/status/2128672364518887798" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-4097e0ceaa73cf999e48.jpg" alt="Google rolls Gemini 4 Neon into Search globally" loading="lazy"></a>
+    <p class="story-summary">Google says Gemini 4 Neon is rolling out globally in Search for Google AI Pro and Ultra subscribers. Eligible users can choose it from the model dropdown in AI Mode for more nuanced and multistep questions. The announcement matters because it places a new model inside an established consumer workflow, rather than requiring a separate application. Availability is explicitly tied to those subscription tiers; the post does not announce universal free access.</p>
+    <div class="story-tags"><span class="tag tag-keyword">LLMs</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-03T22:43:27Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeDevs/status/2128621163396088106" target="_blank" rel="noopener noreferrer">Anthropic puts Managed Agents under Terraform</a></h3>
+<a href="https://x.com/ClaudeDevs/status/2128621163396088106" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-ea575af4895c77e67c08.jpg" alt="Anthropic puts Managed Agents under Terraform" loading="lazy"></a>
+    <p class="story-summary">Anthropic&#x27;s Terraform provider has entered public beta. Developers can define Claude Managed Agents, workspaces, and members as code, keep those definitions with other infrastructure, and inspect proposed changes through terraform plan. The provider is named anthropics/anthropic. This brings familiar infrastructure review practices to agent administration and may make changes easier to reproduce and audit. The announcement describes a beta integration, so it does not establish production maturity or support guarantees.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-03T18:17:51Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeAI/status/2128554320027066723" target="_blank" rel="noopener noreferrer">Claude personal finance beta reaches all eligible U.S. paid users</a></h3>
+<a href="https://x.com/ClaudeAI/status/2128554320027066723" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-a358769b408c6a39daa9.jpg" alt="Claude personal finance beta reaches all eligible U.S. paid users" loading="lazy"></a>
+    <p class="story-summary">Anthropic says Personal Finance in Claude has rolled out in beta to all Pro, Max, and Ultra users in the United States. The update marks expanded availability for a concrete consumer use case, rather than a new general model announcement. Its scope is limited to the named plans and geography. The short announcement does not detail supported financial institutions, data connections, or advisory safeguards, so those capabilities should not be inferred from the rollout alone.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI products</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-03T17:08:08Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2128536778009108496" target="_blank" rel="noopener noreferrer">MedGemma 2 targets supervised clinical applications</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2128536778009108496" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-5f5633a6d180f8cb9f2b.jpg" alt="MedGemma 2 targets supervised clinical applications" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind introduced MedGemma 2 as a multimodal open model for health AI developers, built on Gemma 4. The announcement emphasizes applications with clinical oversight that draw from authorized patient records and cite care guidelines clinicians can verify. This positions the model as a component for supervised healthcare workflows. The post does not establish clinical efficacy or regulatory clearance, and its emphasis on authorization and oversight is central to the intended use.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Health AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-02T20:38:01Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/gdb/status/2128227206942146744" target="_blank" rel="noopener noreferrer">OpenAI announces on-premises support with AWS</a></h3>
+    <p class="story-summary">OpenAI&#x27;s Greg Brockman says on-premises deployments of the company&#x27;s models are now supported through a partnership with AWS. The statement signals an expansion of deployment options for organizations that want models closer to their own infrastructure. It is a notable competitive development for enterprise AI, where deployment control influences purchasing decisions. The collected post does not identify eligible models, hardware requirements, pricing, or contractual terms; those details remain outside this announcement.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-02T16:43:39Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/OriolVinyalsML/status/2128168225401978903" target="_blank" rel="noopener noreferrer">Oriol Vinyals names DiscoLoop AI cofounders</a></h3>
+<a href="https://x.com/OriolVinyalsML/status/2128168225401978903" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-2d7cdb22f1ca40828f27.jpg" alt="Oriol Vinyals names DiscoLoop AI cofounders" loading="lazy"></a>
+    <p class="story-summary">Oriol Vinyals publicly described building DiscoLoop AI with Jeff Dean, Quoc Le, and Sanjay Ghemawat as cofounders. His post focused on getting a new Palo Alto office connected, but the named founding team makes it a substantive company development for the AI industry. The announcement offers no product specification, funding figure, or launch schedule. It supports reporting the team and company identity without speculating about its technical direction or commercial plans.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-02T00:47:04Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/pika_labs/status/2127927494141473048" target="_blank" rel="noopener noreferrer">Pika highlights Seed Audio 1.5 for video soundtracks</a></h3>
+<a href="https://x.com/pika_labs/status/2127927494141473048" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-0dd3fd5124dfc9e9c1e7.jpg" alt="Pika highlights Seed Audio 1.5 for video soundtracks" loading="lazy"></a>
+    <p class="story-summary">Pika announced Seed Audio 1.5 with dialogue, music, and sound effects for video. Its stated capabilities include generation up to six minutes in one pass, six voice references, separate stems, and support for more than thirty languages. Those controls are relevant to creators who need editable audio components rather than a single mixed soundtrack. These are vendor-stated capabilities; the collected post does not include independent quality comparisons or detailed usage limits.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AIGC</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-12-01T18:33:42Z">Dec 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ZoubinGhahrama1/status/2127833536430514519" target="_blank" rel="noopener noreferrer">CellGemma models cellular responses to perturbations</a></h3>
+<a href="https://x.com/ZoubinGhahrama1/status/2127833536430514519" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-386a9a5e93c15c14914d.jpg" alt="CellGemma models cellular responses to perturbations" loading="lazy"></a>
+    <p class="story-summary">Google&#x27;s Zoubin Ghahramani highlighted CellGemma, an open-weight model designed to predict how human cells respond to perturbations. He described it as a resource for studying cancer biology and invited the scientific community to build on the release. This complements clinical AI tools with a model aimed at biological research itself. The announcement establishes the intended research direction, but does not supply validation metrics or demonstrate readiness for patient-specific treatment decisions.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Health AI</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</h2><span>1 story</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-04T12:33:16Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">OpenUI proposes an open standard for generative interfaces</a></h3>
+<a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/github/github-8da12cd494460d8ba2e4.png" alt="OpenUI proposes an open standard for generative interfaces" loading="lazy"></a>
+    <p class="story-summary">The thesysdev/openui repository describes itself as an open standard for generative UI. The TypeScript project had about 16,900 GitHub stars at collection time and was updated on the report date. It is relevant to developers exploring how model outputs become application interfaces and how those interfaces can share conventions. The collected repository description is brief, so it does not establish interoperability guarantees, supported frameworks, or suitability for a particular production workload.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AIGC</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1" fill="none"/><text x="12" y="16" text-anchor="middle" font-size="12">HF</text></svg> HuggingFace</h2><span>8 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.06312" target="_blank" rel="noopener noreferrer">WDDQ trains a Minecraft world model in under 50 GPU hours</a></h3>
+<a href="https://huggingface.co/papers/2612.06312" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-ff0a5cabd62f54833ecb.png" alt="WDDQ trains a Minecraft world model in under 50 GPU hours" loading="lazy"></a>
+    <p class="story-summary">WDDQ proposes a cheaper recipe for training an expressive Minecraft world model from scratch. It combines a highly compressed autoencoder, a causal diffusion decoder, and a masked predictor that conditions latent-frame generation. The authors report outperforming existing open-source models while using fewer than fifty GPU hours, without distilling pretrained visual encoders or relying on privileged geometry. The result is promising for accessible world-model research, with its scope tied to the evaluated Minecraft setting.</p>
+    <div class="story-tags"><span class="tag tag-keyword">World models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.04946" target="_blank" rel="noopener noreferrer">PreVision teaches coding agents to forecast product outcomes</a></h3>
+<a href="https://huggingface.co/papers/2612.04946" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-b0c53761df4962014437.png" alt="PreVision teaches coding agents to forecast product outcomes" loading="lazy"></a>
+    <p class="story-summary">PreVision trains coding agents to anticipate whether their work passes official tests and how the rendered product behaves, rather than merely predicting the next tool observation. Verified forecasts are inserted into reasoning during training to guide action selection. The authors report task-success gains of 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 plus ScaleSWE. The approach links world modeling to software outcomes, though the reported improvements remain benchmark-specific research results.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.06298" target="_blank" rel="noopener noreferrer">DDMD-V distills video diffusion into one forward pass</a></h3>
+<a href="https://huggingface.co/papers/2612.06298" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-a3d0954707fa650244d0.png" alt="DDMD-V distills video diffusion into one forward pass" loading="lazy"></a>
+    <p class="story-summary">DDMD-V presents a one-step distillation method for uniform discrete video diffusion. Its Mei student, distilled from URSA-1.7B, generates forty-nine frames at 320 by 512 resolution in one forward pass. The authors report a VBench total of 82.25 versus 81.75 for the teacher and throughput above fifty frames per second on an H200. Distribution matching and spatiotemporal adversarial regularization underpin the result, offering a research path toward lower-latency video generation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.05654" target="_blank" rel="noopener noreferrer">TensorLean reports 66 previously unknown GPU kernel bugs</a></h3>
+<a href="https://huggingface.co/papers/2612.05654" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-2908b190dac858389587.png" alt="TensorLean reports 66 previously unknown GPU kernel bugs" loading="lazy"></a>
+    <p class="story-summary">TensorLean formally verifies compiled GPU PTX against tensor-level specifications, covering concurrency, termination, functional correctness, and floating-point error bounds. Its semantics and soundness proofs are mechanized in Lean 4. Across 2,078 kernel instances from FlashAttention, DeepGEMM, and Liger, the authors report proving 1,180 correct and finding sixty-six unique previously unknown bugs in many remaining instances. The work brings formal methods closer to production AI infrastructure, with findings reported to developers according to the paper.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.06137" target="_blank" rel="noopener noreferrer">PrismGuard separates agent risk signals from blocking policy</a></h3>
+<a href="https://huggingface.co/papers/2612.06137" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-28cd3d6d383d3ba57301.png" alt="PrismGuard separates agent risk signals from blocking policy" loading="lazy"></a>
+    <p class="story-summary">PrismGuard protects tool-using agents by tracking task intent and execution context separately, then scoring structured safety questions before a tool call. Deterministic rules convert those signals into configurable blocking decisions. The authors report lower attack success in AgentDojo and AgentDyn while retaining substantial benign utility, with a mean guard wait of 138.7 milliseconds. The design addresses the tradeoff between context retention, false alarms, and latency; benchmark results do not imply universal protection against new attacks.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-01T19:00:00Z">Dec 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.04357" target="_blank" rel="noopener noreferrer">Grounded Policy Learning makes computer agents read the screen</a></h3>
+<a href="https://huggingface.co/papers/2612.04357" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-4bae62cc86f638d565a7.png" alt="Grounded Policy Learning makes computer agents read the screen" loading="lazy"></a>
+    <p class="story-summary">Grounded Policy Learning addresses computer agents that choose plausible actions without actually using the current screenshot. It creates counterfactual screen and description pairs, then rewards actions grounded in the visible state. With one thousand AgentNet demonstrations, the authors report OSWorld-Verified success rising from 37.6% to 48.0% for Qwen3.5-9B and from 63.6% to 68.3% for UI-Venus-2-9B. The accompanying CUASense benchmark tests whether actions change when the screen changes.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-11-30T19:00:00Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.02821" target="_blank" rel="noopener noreferrer">DR Tulu 2 trains deep research agents in simulated search</a></h3>
+<a href="https://huggingface.co/papers/2612.02821" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-cab0e981a6940ec25402.png" alt="DR Tulu 2 trains deep research agents in simulated search" loading="lazy"></a>
+    <p class="story-summary">DR-Anything co-designs research questions, verifiers, and simulated search environments from document collections. Its local retrieval reduces search waiting per rollout by a reported factor of 233, avoiding repeated paid web queries during training. The resulting DR-Tulu2-4B reportedly leads open deep-research agents on nine of ten evaluated benchmarks. The authors observe no simulation-to-real gap across their three domains, an encouraging but bounded finding for scaling long-horizon reinforcement learning more economically.</p>
+    <div class="story-tags"><span class="tag tag-keyword">RL</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-11-30T19:00:00Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.02332" target="_blank" rel="noopener noreferrer">Lumine 2 reports full-length AAA game completion</a></h3>
+<a href="https://huggingface.co/papers/2612.02332" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/huggingface/huggingface-9cc1bca277dee4253fc4.png" alt="Lumine 2 reports full-length AAA game completion" loading="lazy"></a>
+    <p class="story-summary">Lumine 2 is an open generalist agent that maps raw pixels to keyboard and mouse actions. It combines recent and episodic memory with a serving approach designed to share one RTX 5090 with the game. Trained on more than ten thousand hours across 134 games, it reportedly completes Cyberpunk 2077 and Spider-Man 2 in roughly twenty-four hours each. The authors identify memory and in-context learning, rather than basic control, as persistent bottlenecks.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-12-04" data-counter-title="NO-FOMO issue 2026-12-04" defer></script>
+</body>
+</html>
