@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-12-05</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../">Archive</a><a href="cn/">中文</a><a href="en/">English</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-12-05</strong><span>DEFAULT EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-12-05" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>3 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-04T22:19:30Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things" target="_blank" rel="noopener noreferrer">SemiAnalysis examines Nvidia and Washington after Jensen returns</a></h3>
+<a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-3ef32627cb467a049ed6.jpg" alt="SemiAnalysis examines Nvidia and Washington after Jensen returns" loading="lazy"></a>
+    <p class="story-summary">SemiAnalysis examines Nvidia’s position in Washington in an article titled No Red Flags: Jensen Is Back, But Things Have Changed. Its synopsis covers GPU smuggling, a BIS interim final rule, prospective RASA and MATCH legislation, China’s response, and future implications. The piece connects leadership developments with export-policy pressure on AI infrastructure. These are the publication’s reported topics and analysis; the collected synopsis alone does not independently establish each underlying allegation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Nvidia</span><span class="tag tag-keyword">Export policy</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-04T16:00:00Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer">OpenAI discounts ChatGPT Enterprise for California agencies</a></h3>
+<a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-7dd96501f27b5a89d487.png" alt="OpenAI discounts ChatGPT Enterprise for California agencies" loading="lazy"></a>
+    <p class="story-summary">OpenAI says eligible California state and local agencies can obtain ChatGPT Enterprise with no monthly platform fee per user and a 50 percent usage discount. The announcement directs interested agencies to request a quote. This is a concrete public-sector pricing change that may affect procurement comparisons and pilot costs. Eligibility, usage economics, and contractual requirements still matter, and the announcement should not be read as unrestricted free access for every government workload.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Public sector</span><span class="tag tag-keyword">Pricing</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-11-30T13:22:31Z">Nov 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment" target="_blank" rel="noopener noreferrer">SemiAnalysis links AI progress with cybersecurity pressure</a></h3>
+<a href="https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/ai-blog/ai-blog-6ecf876bf2b2e528b232.jpg" alt="SemiAnalysis links AI progress with cybersecurity pressure" loading="lazy"></a>
+    <p class="story-summary">SemiAnalysis’ Cybersecurity Monday article connects encryption concerns with AI-driven asymmetry, rising vulnerability counts, software supply-chain attacks, data breaches, and problematic upgrades. Although published earlier in the collection window, its themes are relevant to the current post-quantum migration discussion. The useful connection is operational: defensive teams must coordinate cryptographic change with broader software security work. The collected synopsis outlines an analysis agenda, rather than proving a specific cryptographic breakthrough or incident.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Cybersecurity</span><span class="tag tag-keyword">AI risk</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>5 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-05T13:06:08Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener noreferrer">OpenAI mcpfs surfaces as an MCP filesystem project</a></h3>
+<a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-23a90dd71b64522e2e2a.png" alt="OpenAI mcpfs surfaces as an MCP filesystem project" loading="lazy"></a>
+    <p class="story-summary">A Hacker News submission points to OpenAI’s mcpfs repository, described as MCP Filesystem Tools. Filesystem access is a practical integration point for agents that need to inspect and manipulate local work. The candidate identifies the repository and its purpose but provides no implementation details or security guarantees. Developers considering adoption should review the actual permission model and tool behavior before allowing it to operate on sensitive or valuable files.</p>
+    <div class="story-tags"><span class="tag tag-keyword">MCP</span><span class="tag tag-keyword">Filesystem</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-05T08:00:58Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://calmatters.digitaldemocracy.org/bills/b-29278" target="_blank" rel="noopener noreferrer">California human-support bill draws attention amid automation</a></h3>
+    <p class="story-summary">A California legislative page is drawing attention on Hacker News under the headline that businesses will be required to provide customers with human support. The item is relevant to companies deploying automated service agents because escalation paths affect product design and operating costs. The collected candidate does not establish the bill’s final legal status, effective date, or detailed scope. Those specifics require checking the legislative record before making compliance decisions.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Policy</span><span class="tag tag-keyword">Customer support</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-05T01:56:13Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener noreferrer">OpenAI preprint claims a result on smooth four-dimensional Poincare</a></h3>
+<a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-81437164c8b1b36c1aac.png" alt="OpenAI preprint claims a result on smooth four-dimensional Poincare" loading="lazy"></a>
+    <p class="story-summary">A preprint in OpenAI’s mathematics repository is circulating under a Hacker News headline claiming the smooth four-dimensional Poincare conjecture has been disproved. The linked paper concerns exotic four-spheres detected by Khovanov homology. This is potentially significant mathematical news, but a headline and repository publication are not substitutes for expert verification. The collected metadata does not establish acceptance of the proof or identify how much of the work was performed by AI.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Mathematics</span><span class="tag tag-keyword">AI research</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-05T01:02:50Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener noreferrer">Make Me a Million-Bench evaluates AI company-building</a></h3>
+<a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/hacker-news/hacker-news-795d9c1dd7fabcab69ab.webp" alt="Make Me a Million-Bench evaluates AI company-building" loading="lazy"></a>
+    <p class="story-summary">Andon Labs’ Make Me a Million-Bench is presented as a benchmark in which AI systems build companies in the real world. The item attracted substantial Hacker News discussion, reflecting interest in evaluating agents beyond isolated tasks. Real-world business outcomes raise questions about time horizons, starting resources, supervision, and comparable opportunities. The collected candidate supplies the benchmark’s framing rather than results or a full methodology, so performance conclusions would be premature.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span><span class="tag tag-keyword">Evaluation</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-05T00:32:42Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener noreferrer">User reports an unprompted discovery by OpenAI Dot</a></h3>
+    <p class="story-summary">A user account titled My OpenAI Dot made a discovery without me asking became one of the strongest AI discussions in the collected Hacker News set. Greg Brockman also highlighted the idea of Dot proactively pursuing a topic of interest. The story is a useful signal of interest in persistent, proactive assistants. It remains a reported individual experience; the available candidate does not establish scientific novelty, reproducibility, or general reliability.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Dot</span><span class="tag tag-keyword">Proactive agents</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>12 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-03T03:18:54Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AnthropicAI/status/2128328091781226844" target="_blank" rel="noopener noreferrer">Major technology companies back post-quantum migration</a></h3>
+<a href="https://x.com/AnthropicAI/status/2128328091781226844" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-dd3f6cf9703f13520ecd.jpg" alt="Major technology companies back post-quantum migration" loading="lazy"></a>
+    <p class="story-summary">Anthropic published a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle supporting U.S. government guidance to transition toward post-quantum cryptography. The statement is a significant coordination signal across cloud and AI infrastructure providers. Its practical relevance is migration planning across shared dependencies and long-lived systems. The collected excerpt supports the call to transition; it does not establish that a particular encryption algorithm has already been broken.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Security</span><span class="tag tag-keyword">Post-quantum</span><span class="tag tag-area">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-04T19:29:25Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeDevs/status/2128934718662172914" target="_blank" rel="noopener noreferrer">Claude Code desktop adds editable project guidance</a></h3>
+<a href="https://x.com/ClaudeDevs/status/2128934718662172914" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-35f65ded8b70663cb8bc.jpg" alt="Claude Code desktop adds editable project guidance" loading="lazy"></a>
+    <p class="story-summary">Anthropic says Claude Code desktop can now draft a CLAUDE.md file and let users edit it inside the application, alongside memory and settings.json. The announcement specifies paid plans and local folders. This makes project instructions and configuration more accessible within the coding workflow. Teams evaluating the feature should distinguish the convenience of drafting guidance from the separate work of checking that those instructions accurately describe their repository and development practices.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span><span class="tag tag-keyword">Claude Code</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-04T19:21:03Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank" rel="noopener noreferrer">Anthropic shares its pretraining-loss trend</a></h3>
+<a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-c8115ada222b335ff133.jpg" alt="Anthropic shares its pretraining-loss trend" loading="lazy"></a>
+    <p class="story-summary">Anthropic says Chief Science Officer Jared Kaplan is sharing the company’s pretraining-loss trend after OpenAI shared a corresponding trend for its models. Kaplan also discusses the advantages and drawbacks of using loss to measure frontier progress. The disclosure adds material to the debate over whether scaling remains productive. Loss curves are useful evidence about training behavior, but comparing them with real-world capability still requires attention to evaluation methods and underlying data.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Pretraining</span><span class="tag tag-keyword">Scaling</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-04T15:40:52Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/rasbt/status/2128877203689521377" target="_blank" rel="noopener noreferrer">Qwen4 architecture shifts its attention layers</a></h3>
+<a href="https://x.com/rasbt/status/2128877203689521377" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-a3877d67350eba5bd09c.jpg" alt="Qwen4 architecture shifts its attention layers" loading="lazy"></a>
+    <p class="story-summary">Sebastian Raschka highlights Qwen4’s hybrid architecture: Gated DeltaNet occupies 30 of 40 layers, while the other ten use Qwen Sparse Attention rather than full gated attention. His post notes that Qwen3.8-Flash-Next previously used this design. The useful signal is the architectural composition, rather than an unsupported claim of universal performance gains. Developers comparing models should examine how the hybrid structure interacts with their inference workload and supported runtime.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Qwen4</span><span class="tag tag-keyword">Architecture</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-04T02:03:30Z">Dec 4</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AnimaAnandkumar/status/2128671505739661627" target="_blank" rel="noopener noreferrer">A framework targets certification of neural operators</a></h3>
+<a href="https://x.com/AnimaAnandkumar/status/2128671505739661627" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-380e2128964c23e2eff3.jpg" alt="A framework targets certification of neural operators" loading="lazy"></a>
+    <p class="story-summary">Anima Anandkumar introduces Function-Space Certification for Neural Operators, describing a framework for certifying adversarial robustness, partial differential equation residuals, boundary conditions, and solution accuracy. The work targets a central challenge in scientific machine learning: determining when learned operators satisfy meaningful mathematical or physical constraints. The announcement identifies the properties under study, but the collected excerpt does not provide numerical results or establish that certification is practical for every scientific deployment.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI for science</span><span class="tag tag-keyword">Neural operators</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-03T22:34:56Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ZoubinGhahrama1/status/2128619017623449763" target="_blank" rel="noopener noreferrer">Google releases MedGemma 2 and CellGemma open weights</a></h3>
+<a href="https://x.com/ZoubinGhahrama1/status/2128619017623449763" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-9e6bda2a41ee937e3d4f.jpg" alt="Google releases MedGemma 2 and CellGemma open weights" loading="lazy"></a>
+    <p class="story-summary">Google research leader Zoubin Ghahramani highlights two open-weight releases in three days: MedGemma 2 for healthcare and CellGemma for cancer biology. Together they illustrate the expansion of specialized models beyond general chat interfaces. Open weights can give researchers more flexibility in local experimentation and adaptation. The announcement establishes the releases and their intended domains, rather than clinical effectiveness; real medical use still depends on validation for the specific task and population.</p>
+    <div class="story-tags"><span class="tag tag-keyword">MedGemma</span><span class="tag tag-keyword">CellGemma</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-03T20:38:59Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2128589837691412749" target="_blank" rel="noopener noreferrer">Gemini API adds instruction and tool updates during conversations</a></h3>
+    <p class="story-summary">Google amplified a developer announcement introducing mid-conversation instruction and tool updates in the Gemini API, including a new system_input step. This is relevant to agents whose available tools or operating context change while a task is underway. The collected excerpt confirms the feature direction but omits the full interface specification. Teams should consult the API documentation before depending on precise ordering, persistence, or conflict-resolution behavior in production workflows.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Gemini API</span><span class="tag tag-keyword">Tool use</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-12-03T16:37:37Z">Dec 3</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Kyle_L_Wiggers/status/2128529098012000429" target="_blank" rel="noopener noreferrer">Ai2 introduces Molmo 3 visual capabilities</a></h3>
+<a href="https://x.com/Kyle_L_Wiggers/status/2128529098012000429" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-40f5188c287ad7aaf9fd.jpg" alt="Ai2 introduces Molmo 3 visual capabilities" loading="lazy"></a>
+    <p class="story-summary">Ai2’s Kyle Wiggers announces Molmo 3 and describes a model that can point, segment, and count visual content, with a demo available for exploration. These capabilities matter for applications that need localized visual outputs rather than only image descriptions. The brief announcement does not provide benchmark results, licensing details, or deployment requirements. Its significance is the expansion of the visual-model toolkit, with comparative quality left for direct evaluation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Molmo 3</span><span class="tag tag-keyword">Vision</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>09</span><time datetime="2026-12-02T23:48:14Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/pika_labs/status/2128275078312014036" target="_blank" rel="noopener noreferrer">Pika offers Fish Audio S3 Pro free through December</a></h3>
+<a href="https://x.com/pika_labs/status/2128275078312014036" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-00c053a20e6e5ec80d1d.jpg" alt="Pika offers Fish Audio S3 Pro free through December" loading="lazy"></a>
+    <p class="story-summary">Pika says Fish Audio’s S3 Pro text-to-speech model is free on its platform until December 31. The announcement describes expressive speech, delivery controls, and support for more than 90 languages. This is a concrete access and pricing update for creators assembling speech and visual workflows. The post does not define every usage limit or commercial condition, so the temporary offer should be evaluated against the platform’s applicable terms.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Speech</span><span class="tag tag-keyword">Pika</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>10</span><time datetime="2026-12-02T17:25:29Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2128178754891415604" target="_blank" rel="noopener noreferrer">Google announces Gemini 4 Live and Live Translate</a></h3>
+    <p class="story-summary">Google shared Sundar Pichai’s announcement of Gemini 4 Live and Gemini 4 Live Translate. The collected excerpt claims more than a threefold speed improvement and a 0.39-second time to first audio for Gemini 4 Live. Lower response latency is particularly relevant to conversational and translation experiences. These are vendor-reported figures; the excerpt does not specify the full benchmark setup, language coverage, or availability conditions needed for a complete comparison.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Gemini</span><span class="tag tag-keyword">Realtime</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>11</span><time datetime="2026-12-02T14:23:46Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/natolambert/status/2128133023946113459" target="_blank" rel="noopener noreferrer">Amazon Ergo draws attention to U.S. open-weight competition</a></h3>
+<a href="https://x.com/natolambert/status/2128133023946113459" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/twitter/twitter-c60b5114a34a4d007a3d.jpg" alt="Amazon Ergo draws attention to U.S. open-weight competition" loading="lazy"></a>
+    <p class="story-summary">Nathan Lambert argues that Amazon’s Ergo could mark a turning point for U.S. open-weight models if its reported scores hold up in hands-on use and downstream post-training. His emphasis is explicitly conditional. The release adds an important competitive reference point, but benchmark placement alone cannot settle practical model choice. Independent task testing and adaptation results will determine whether the model’s apparent strength translates into useful alternatives for developers.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Amazon Ergo</span><span class="tag tag-keyword">Open weights</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>12</span><time datetime="2026-12-02T00:50:44Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/hardmaru/status/2127928419031941126" target="_blank" rel="noopener noreferrer">Sakana AI releases its first mobile app</a></h3>
+    <p class="story-summary">Sakana AI announced its first mobile application for iOS and Android, available free in multiple countries and regions including Japan and the United States. David Ha amplified the release announcement. This brings the company’s consumer offering to mobile distribution and provides a direct route for users to try it. The collected post establishes platform and regional availability but does not specify the model stack, feature limits, or long-term pricing.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Sakana AI</span><span class="tag tag-keyword">Apps</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</h2><span>3 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-05T16:10:24Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer">Unsloth combines local LLM and diffusion workflows</a></h3>
+<a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/github/github-5ba4a50d51e918329bce.png" alt="Unsloth combines local LLM and diffusion workflows" loading="lazy"></a>
+    <p class="story-summary">The Unsloth repository describes a local interface for running and training language models and diffusion models. Its listed support includes GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, and FLUX. The project is relevant to teams seeking local experimentation across several model families. Repository popularity and a supported-model list are useful discovery signals, but they do not establish compatibility with every hardware configuration or the quality of a particular training recipe.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Local AI</span><span class="tag tag-keyword">Unsloth</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-05T11:41:35Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">oMLX serves local models on Apple Silicon</a></h3>
+<a href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/github/github-04a5064f18de1e35e331.png" alt="oMLX serves local models on Apple Silicon" loading="lazy"></a>
+    <p class="story-summary">The oMLX repository describes an LLM inference server for Apple Silicon with continuous batching and SSD caching, managed from the macOS menu bar. The combination targets practical local serving rather than only interactive model demos. Batching and caching can matter when serving repeated or concurrent requests, although the collected description contains no benchmark data. Users should test memory pressure, storage behavior, and latency with their own models and request patterns.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Local inference</span><span class="tag tag-keyword">Apple Silicon</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-05T00:42:02Z">Dec 5</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">Infisical extends infrastructure security to AI agents</a></h3>
+<a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="screenshot/github/github-f4e3998470efb3405cbb.png" alt="Infisical extends infrastructure security to AI agents" loading="lazy"></a>
+    <p class="story-summary">Infisical describes itself as an open-source platform for securing secrets, certificates, access, and AI agents. Its appearance among the collected repositories highlights a practical dependency of agent deployment: managing credentials and permissions alongside application infrastructure. The candidate describes the platform’s scope rather than a specific new release or audited security outcome. Teams evaluating it should inspect the integration and access controls relevant to their own agent execution environment.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent security</span><span class="tag tag-keyword">Infrastructure</span><span class="tag tag-area">AI technology</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-12-05" data-counter-title="NO-FOMO issue 2026-12-05" defer></script>
+</body>
+</html>
