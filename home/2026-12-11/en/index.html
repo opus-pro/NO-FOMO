@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-12-11</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../../../home/" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../../../home/">Archive</a><a href="../cn/">中文</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-12-11</strong><span>ENGLISH EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-12-11" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>4 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-10T00:00:00Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic updates misalignment and AI R&amp;D risk assessments</a></h3>
+<a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-88ab0d834e140996004a.jpg" alt="Anthropic updates misalignment and AI R&amp;D risk assessments" loading="lazy"></a>
+    <p class="story-summary">Anthropic published two updates to its August 2026 Risk Report, covering catastrophic risk from misalignment and automated AI research and development. The company says its latest internal models changed its assessment of these risks. This is a material safety disclosure from a frontier developer, distinct from a new public model launch. The update’s significance lies in revisiting risk judgments as capabilities change; the short collected description does not establish a numerical probability of catastrophe.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-09T18:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener noreferrer">OpenAI and Moonshot introduce earlier violence interventions</a></h3>
+<a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-9aaa3714ce73d7126d38.png" alt="OpenAI and Moonshot introduce earlier violence interventions" loading="lazy"></a>
+    <p class="story-summary">OpenAI and Moonshot are partnering on earlier interventions intended to prevent violence-related harm in ChatGPT. The announcement names in-chat warnings and temporary account pauses as safeguards. The collaboration moves safety intervention into the interaction itself, rather than relying solely on a final response decision. Its practical importance depends on identifying concerning behavior accurately and intervening appropriately; the collected announcement does not provide measured effectiveness or error rates for these safeguards.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-10T08:00:00Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener noreferrer">CryoAnalysisBench tests AI on molecular reconstruction</a></h3>
+<a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-4009cd96dd7293702503.png" alt="CryoAnalysisBench tests AI on molecular reconstruction" loading="lazy"></a>
+    <p class="story-summary">OpenAI and Ligo Biosciences built CryoAnalysisBench to evaluate AI on 100 cryo-electron microscopy tasks. According to the announcement, GPT-6.2 Astra matched expert results on some simpler molecular structures. The benchmark gives a concrete scientific workflow for evaluating model assistance rather than relying only on general reasoning tests. The qualification matters: success on selected simpler structures does not imply expert-level performance across all molecular reconstruction tasks or fully autonomous structural biology.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI science</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-09T00:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.sglang.io/blog/voxt-dictation" target="_blank" rel="noopener noreferrer">Voxt overlaps dictation recognition and revision</a></h3>
+<a href="https://www.sglang.io/blog/voxt-dictation" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-37790b7ad351b5c4b28d.png" alt="Voxt overlaps dictation recognition and revision" loading="lazy"></a>
+    <p class="story-summary">SGLang describes Voxt, an open-source macOS voice agent built on SGLang Omni, as a way to improve the quality-latency tradeoff in dictation. Speech recognition and language-model revision run while the user speaks, aiming to keep the wait after stopping constant. The design makes latency a pipeline problem rather than merely a faster-model problem. The collected description explains the approach but does not provide a complete comparative benchmark across recording lengths and devices.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Speech AI</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>3 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-11T12:28:05Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank" rel="noopener noreferrer">TRACE Act criticism dominates open-model discussion</a></h3>
+<a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-ce883436b38afa92dea5.jpg" alt="TRACE Act criticism dominates open-model discussion" loading="lazy"></a>
+    <p class="story-summary">A commentary criticizing Dario Amodei’s position on the TRACE Act became the highest-scoring item in today’s collected Hacker News set, with 1,241 points and 546 comments. Its central concern is the effect of proposed regulation on open language models. The headline expresses an accusation, not a verified legislative outcome. The strong response makes open-model access and regulatory burden a major discussion topic, while the underlying claims require scrutiny against primary legislative text.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI policy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-11T08:57:01Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://openface.co/" target="_blank" rel="noopener noreferrer">OpenFace proposes a permanent archive for open models</a></h3>
+<a href="https://openface.co/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-4ba4a0f5e0c495c88b8e.png" alt="OpenFace proposes a permanent archive for open models" loading="lazy"></a>
+    <p class="story-summary">OpenFace appeared on Hacker News as a project positioning itself as a permanent archive for open-source AI models. The submission attracted 345 points and 81 comments at collection time, reflecting interest in preserving model availability. Archival infrastructure is increasingly relevant as model access becomes a policy and platform dependency. The collected source establishes the project’s stated purpose and community attention, but does not verify its permanence, coverage or long-term funding.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Open models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-11T01:42:06Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener noreferrer">Anthropic links pretraining data to misalignment</a></h3>
+<a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-11aed3bd150ff7e610c3.png" alt="Anthropic links pretraining data to misalignment" loading="lazy"></a>
+    <p class="story-summary">Anthropic’s Alignment Science post argues that pretraining data can play a substantial role in model misalignment. Its official announcement describes several lines of evidence and recommends filtering high-risk material from pretraining data. The article also drew substantial discussion on Hacker News. The finding shifts attention toward the upstream training corpus, alongside post-training safeguards, while the recommendation should be interpreted in the context of the experiments rather than as a universal guarantee of safety.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI safety</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>12 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-10T18:17:35Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeAI/status/2131090969177334183" target="_blank" rel="noopener noreferrer">Claude Duet leaves research preview</a></h3>
+<a href="https://x.com/ClaudeAI/status/2131090969177334183" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-14de8a90c271c9444465.jpg" alt="Claude Duet leaves research preview" loading="lazy"></a>
+    <p class="story-summary">Anthropic says Claude Duet is leaving research preview as a proactive work agent that checks connected tools, including email and calendars, and picks up tasks without waiting for a prompt. Availability spans more than 150 countries across Pro, Max, Ultra and Team plans, without a waitlist. The release makes proactive assistance more broadly accessible and puts permission design, task visibility and reliable delegation at the center of everyday agent use.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-11T15:00:55Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2131403865073274908" target="_blank" rel="noopener noreferrer">DeepMind targets power-grid congestion with CANOS models</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2131403865073274908" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d67c17094aa3642b99a4.jpg" alt="DeepMind targets power-grid congestion with CANOS models" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind introduced CANOS-PST and CANOS-Switch, two physics-grounded AI models designed to ease congestion on power grids. The company says they use existing grid hardware to reroute electricity around bottlenecks in milliseconds, faster than conventional tools. The announcement points toward operational AI applications in critical infrastructure, where physical constraints matter as much as prediction quality. The post does not establish deployment scale or independently verified reliability across grids.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-11T05:50:49Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/hardmaru/status/2131265427837985255" target="_blank" rel="noopener noreferrer">Sakana AI and Hitachi form cybersecurity alliance</a></h3>
+<a href="https://x.com/hardmaru/status/2131265427837985255" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d2a096d912f153238c43.jpg" alt="Sakana AI and Hitachi form cybersecurity alliance" loading="lazy"></a>
+    <p class="story-summary">Sakana AI announced a strategic alliance with Hitachi covering cybersecurity and sovereign AI. The partnership pairs Sakana’s Fugu-Cyber and forthcoming Sawara model with Hitachi’s experience in rail, energy and manufacturing. Its stated aim is to defend infrastructure while feeding operational lessons back into AI safety. This is a concrete industry collaboration around deploying AI in sensitive environments, although the announcement does not provide measured security outcomes or rollout milestones.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI security</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-10T23:09:12Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AndrewYNg/status/2131164355777700156" target="_blank" rel="noopener noreferrer">Andrew Ng builds a lab for human development with AI</a></h3>
+<a href="https://x.com/AndrewYNg/status/2131164355777700156" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d798f8ca10c78e75e973.jpg" alt="Andrew Ng builds a lab for human development with AI" loading="lazy"></a>
+    <p class="story-summary">Andrew Ng says he is building LearnVectorAI as a frontier human development lab. His argument is that investment in making AI smarter should be matched by effort to help people become more capable with AI. The announcement places education and human capability alongside model development in the industry agenda. It describes a direction and organization, rather than publishing evidence of learning gains, a detailed product specification or a validated training method.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-10T20:46:57Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2131128559779614918" target="_blank" rel="noopener noreferrer">Google says Gemini eyewear starts reaching shelves</a></h3>
+<a href="https://x.com/Google/status/2131128559779614918" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-19303e0c052e4c2d2813.jpg" alt="Google says Gemini eyewear starts reaching shelves" loading="lazy"></a>
+    <p class="story-summary">Google says intelligent eyewear developed with Samsung, Gentle Monster and Warby Parker is starting to reach retail shelves. The glasses integrate Gemini for everyday assistance, and the company emphasizes privacy for both wearers and people around them. The announcement extends AI assistants into a persistent, wearable interface. Practical usefulness will depend on interaction quality and social acceptance; this source does not provide an independent review, pricing comparison or battery-life assessment.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI products</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-10T17:10:56Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2131074195765227562" target="_blank" rel="noopener noreferrer">DeepMind releases Gemini transcription models</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2131074195765227562" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-a679f772803efc53fd9e.jpg" alt="DeepMind releases Gemini transcription models" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind announced Gemini Transcribe 1 and Transcribe Live 1 for speech-to-text workloads. The models target voice agents and long recordings, with the company highlighting more accurate capture of calls and meetings for developers and enterprises. Separating live transcription from recorded-audio workflows reflects their different latency requirements. The announcement establishes the product direction, but does not itself supply benchmark tables or independent evidence for the claimed accuracy improvements.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Speech AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-10T14:01:59Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2131026645905551768" target="_blank" rel="noopener noreferrer">AlphaFold Kinome moves toward cellular signaling</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2131026645905551768" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-4adc688c3efa73e61efa.jpg" alt="AlphaFold Kinome moves toward cellular signaling" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind introduced AlphaFold Kinome as a model for predicting how cells process signals. The company frames the work as a step beyond protein shapes toward understanding how proteins communicate, and ultimately toward a virtual cell. This expands the scientific ambition associated with the AlphaFold family. The announcement should be read as a model introduction and research direction, rather than evidence that a complete or clinically validated virtual cell already exists.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI science</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-12-09T20:38:01Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeDevs/status/2130763921577726006" target="_blank" rel="noopener noreferrer">Anthropic adds asynchronous tools for agents</a></h3>
+<a href="https://x.com/ClaudeDevs/status/2130763921577726006" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-078afb26b2650af6dfb3.jpg" alt="Anthropic adds asynchronous tools for agents" loading="lazy"></a>
+    <p class="story-summary">Anthropic is launching asynchronous tools on the Messages API and Claude Managed Agents. The feature lets Claude continue working while longer tool operations finish, with test suites, ingestion jobs and complex searches given as examples. This changes how agent workflows can schedule work that takes minutes. Developers still need clear completion handling and dependable task state, because concurrent progress is useful only when later actions consume results that are actually ready.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent tools</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>09</span><time datetime="2026-12-09T18:55:57Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeAI/status/2130738235211129256" target="_blank" rel="noopener noreferrer">Claude Explore adds discovery and remixing for artifacts</a></h3>
+<a href="https://x.com/ClaudeAI/status/2130738235211129256" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-30deb71e703b2606944b.jpg" alt="Claude Explore adds discovery and remixing for artifacts" loading="lazy"></a>
+    <p class="story-summary">Anthropic introduced Explore, a page for discovering shared Claude artifacts and creating personal versions of them. Team and Enterprise organizations receive their own Explore page, while a public page is available for browsing. The feature is in beta on web and desktop. It adds a distribution and reuse layer around generated applications and interactive content, making artifact discovery a product surface rather than leaving sharing entirely to individual links.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI products</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>10</span><time datetime="2026-12-09T17:44:55Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2130720360748220839" target="_blank" rel="noopener noreferrer">Google expands Gemini agents across workplace tools</a></h3>
+<a href="https://x.com/Google/status/2130720360748220839" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d0d8669ad0880fb3065d.jpg" alt="Google expands Gemini agents across workplace tools" loading="lazy"></a>
+    <p class="story-summary">Google announced broader global access to the Gemini agent across Workspace and enterprise tools. The update includes specialized agents called minis, expanded model choices, governance features and simplified onboarding. Together these changes position agent deployment as an organizational workflow decision, beyond an individual chatbot interaction. The source describes the rollout and feature categories, but does not quantify productivity gains or show how effectively governance controls perform in different enterprise environments.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Enterprise AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>11</span><time datetime="2026-12-09T16:30:44Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GoogleDeepMind/status/2130701692882534741" target="_blank" rel="noopener noreferrer">Nano Banana 3 exposes editable SVG output</a></h3>
+<a href="https://x.com/GoogleDeepMind/status/2130701692882534741" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-f122c9b1feaf7ef09411.jpg" alt="Nano Banana 3 exposes editable SVG output" loading="lazy"></a>
+    <p class="story-summary">Google DeepMind highlighted layered SVG output from Nano Banana 3 through the Gemini API and Google Flow. Instead of a flat image, the output supports direct changes to text and objects, with the announcement describing adjustments to labels, lighting and shadows. Editable structure matters for production design because teams often need revisions after generation. The post demonstrates intended capabilities without establishing fidelity across every type of artwork or downstream vector editor.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative media</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>12</span><time datetime="2026-12-10T19:42:58Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/pika_labs/status/2131112457037049920" target="_blank" rel="noopener noreferrer">Pika adds MAGI-2 video generation</a></h3>
+<a href="https://x.com/pika_labs/status/2131112457037049920" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-f6e6787b1ec1edcadb5a.jpg" alt="Pika adds MAGI-2 video generation" loading="lazy"></a>
+    <p class="story-summary">Pika announced that MAGI-2 is available on its platform, advertising generations up to 30 seconds, support for as many as 20 references and 1080p output. These controls are relevant to creators who need longer shots and continuity across visual inputs. The short launch post provides capability limits rather than a comparative evaluation, so it does not establish how well motion, identity or style remain consistent throughout every generated clip.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</h2><span>2 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-11T16:16:28Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">World Monitor connects intelligence feeds through MCP</a></h3>
+<a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/github/github-29d76f6bbb7d6829986a.png" alt="World Monitor connects intelligence feeds through MCP" loading="lazy"></a>
+    <p class="story-summary">World Monitor is an open-source real-time intelligence dashboard with a REST API and MCP server. Its repository description covers geopolitics, conflicts, shipping chokepoints, markets and country risk. For agent builders, the MCP interface offers a structured way to connect external situational information to workflows. The collected repository snapshot shows substantial interest, but neither its star count nor its description independently establishes data accuracy, freshness or suitability for consequential decisions.</p>
+    <div class="story-tags"><span class="tag tag-keyword">MCP</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-11T08:33:22Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">LangBot brings agent workflows into chat platforms</a></h3>
+<a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/github/github-6732f5f143fb6e853658.png" alt="LangBot brings agent workflows into chat platforms" loading="lazy"></a>
+    <p class="story-summary">LangBot is an open-source framework for running AI agents inside chat applications. Its repository describes workflow and knowledge-base orchestration, a plugin system, multiple model integrations and support for a broad range of messaging platforms. The project is relevant to teams placing agents where users already collaborate. The description outlines integration breadth, while deployment teams would still need to assess permissions, data handling and operational behavior in their own chosen channels.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1" fill="none"/><text x="12" y="16" text-anchor="middle" font-size="12">HF</text></svg> HuggingFace</h2><span>8 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-09T19:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.16310" target="_blank" rel="noopener noreferrer">SC-dLLM converts autoregressive models with less training</a></h3>
+<a href="https://huggingface.co/papers/2612.16310" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-fb2fe53d963748a2a7cd.png" alt="SC-dLLM converts autoregressive models with less training" loading="lazy"></a>
+    <p class="story-summary">SC-dLLM converts pretrained autoregressive language models into blockwise generation with semi-continuous states. Unresolved token positions retain intermediate denoising information while confident predictions become discrete context. The authors report a 7B conversion using about 1.1 billion additional training tokens, with improvements over their autoregressive initializers and several diffusion baselines across seven benchmarks. The work offers a practical route to studying alternative generation mechanisms, with efficiency and quality claims scoped to the reported experimental comparisons.</p>
+    <div class="story-tags"><span class="tag tag-keyword">LLM research</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-09T19:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.16694" target="_blank" rel="noopener noreferrer">SLICE accelerates localized image editing</a></h3>
+<a href="https://huggingface.co/papers/2612.16694" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-f1af56a5a6f17ae54fd6.png" alt="SLICE accelerates localized image editing" loading="lazy"></a>
+    <p class="story-summary">SLICE reduces image-editing computation by executing a pretrained editor on selected edit tokens and surrounding context, without retraining. Occasional dense evaluations estimate drift and correct subsequent sparse steps. The authors report roughly 2.24 to 2.35 times H100 speedups on local edits with Qwen-Image-Edit and FLUX.1 Kontext, and larger gains when combined with temporal caching. The contribution targets the mismatch between a small requested change and the cost of processing an entire image.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative media</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-09T19:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.17336" target="_blank" rel="noopener noreferrer">Coding agents steer video motion with point tracks</a></h3>
+<a href="https://huggingface.co/papers/2612.17336" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-83b60ffe60c47f466626.png" alt="Coding agents steer video motion with point tracks" loading="lazy"></a>
+    <p class="story-summary">This research uses a coding agent to translate requested video motion edits into explicit point tracks. Vision tools measure the original motion, generated code creates target trajectories, and a track-conditioned video model produces the edit while unchanged tracks preserve the scene. A fresh agent session reviews results and can revise tracks with user approval. The authors report improved editing accuracy and preservation, illustrating how explicit motion representations can give agents more precise control than text prompts alone.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-09T19:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.16400" target="_blank" rel="noopener noreferrer">B-MEM grounds agent skills in an explicit belief state</a></h3>
+<a href="https://huggingface.co/papers/2612.16400" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-477593a2d380d18fbecb.png" alt="B-MEM grounds agent skills in an explicit belief state" loading="lazy"></a>
+    <p class="story-summary">B-MEM maintains a natural-language belief about an agent’s environment and task progress, then uses that state to decide whether retrieved skills are applicable and useful. This addresses a weakness of simply adding procedures to context: agents may follow steps that are unnecessary or infeasible. The authors report strong results on ALFWorld, WebShop and SkillsBench, including gains when paired with reinforcement learning. The central lesson is that reusable skills need situational interpretation, not just retrieval.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent research</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-09T19:00:00Z">Dec 9</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.17162" target="_blank" rel="noopener noreferrer">DONK couples multiplayer video with explicit world state</a></h3>
+<a href="https://huggingface.co/papers/2612.17162" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-36a453d05919c6e61a55.png" alt="DONK couples multiplayer video with explicit world state" loading="lazy"></a>
+    <p class="story-summary">DONK jointly generates multi-view video and explicit entity states for multiplayer world modeling. Entity tokens are denoised alongside video so different players’ views share a common state, and edits propagate across views. The authors report real-time one-step generation and strong comparisons on four-player Rocket League, with additional experiments in Counter-Strike 2. The approach is relevant to interactive simulation because visual plausibility alone does not ensure consistent consequences for several simultaneous participants.</p>
+    <div class="story-tags"><span class="tag tag-keyword">World models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-08T19:00:00Z">Dec 8</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.15631" target="_blank" rel="noopener noreferrer">Qwen-SVG explores code as a multimodal representation</a></h3>
+<a href="https://huggingface.co/papers/2612.15631" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-e7def6f5a33628356431.png" alt="Qwen-SVG explores code as a multimodal representation" loading="lazy"></a>
+    <p class="story-summary">Qwen-SVG represents language, images, video and audio through executable code. Its components describe text, shapes and motion, while CodeAudio uses quantized cosine coefficients and related parameters that a JavaScript renderer turns into waveforms. The authors demonstrate the formulation across nine tasks. The research connects multimodal generation with editable structure, exposing parameters directly instead of hiding every modality inside latent representations; its demonstrations do not establish superiority across all conventional generation systems.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Multimodal AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-07T19:00:00Z">Dec 7</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.07307" target="_blank" rel="noopener noreferrer">GoodCodeBench separates passing tests from maintainability</a></h3>
+<a href="https://huggingface.co/papers/2612.07307" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-efb00f3f76dfaa428513.png" alt="GoodCodeBench separates passing tests from maintainability" loading="lazy"></a>
+    <p class="story-summary">GoodCodeBench evaluates coding agents on 100 real review tasks across 91 repositories and 13 languages. Existing tests often remain green even when agents fail to resolve maintainability concerns: the authors report that 51.5 percent of test-passing patches fail their review process. Evaluation combines judges from three model families with static checks. The benchmark highlights partial migrations, wrappers and untested paths as problems that test pass rates alone can conceal, while judge-based assessment remains part of the methodology.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Coding agents</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-12-02T19:00:00Z">Dec 2</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.05288" target="_blank" rel="noopener noreferrer">Perdura puts durable task state in the agent runtime</a></h3>
+<a href="https://huggingface.co/papers/2612.05288" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-c4decd2cb9da8e03fb3c.png" alt="Perdura puts durable task state in the agent runtime" loading="lazy"></a>
+    <p class="story-summary">Perdura proposes a division of responsibility for code-acting agents: the model decides what to do, while the runtime maintains task state and presents a useful projection of it. The authors report a score-cost Pareto position in seven of eight tested settings against four harnesses. Removing the state mechanisms raised cost for a strong model, while stored state enabled recovery after interruption. The work argues that better orchestration can improve reliability and efficiency without changing model weights.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent research</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-12-11" data-counter-title="NO-FOMO issue 2026-12-11" defer></script>
+</body>
+</html>
