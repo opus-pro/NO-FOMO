@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2026-12-13</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../../../home/" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../../../home/">Archive</a><a href="../cn/">中文</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2026-12-13</strong><span>ENGLISH EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2026-12-13" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>2 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-12T00:00:00Z">Dec 12</time></div>
+  <div class="story-body">
+    <h3><a href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" target="_blank" rel="noopener noreferrer">Armin Ronacher uses an agent to troubleshoot home networking</a></h3>
+<a href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-7ca3e87ea2e61044ed28.png" alt="Armin Ronacher uses an agent to troubleshoot home networking" loading="lazy"></a>
+    <p class="story-summary">Armin Ronacher describes using the Pi agent to troubleshoot modem and router configuration, including a broken settings interface and IPv6 problems. His practical lesson is to keep a separate internet connection available while the agent changes the network it is diagnosing. He used phone tethering prioritized over Wi Fi so the model could remain reachable. The account illustrates useful operational assistance, while remaining one practitioner’s experience rather than a systematic reliability study.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent operations</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-10T02:40:53Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://newsletter.semianalysis.com/p/vlsi2026" target="_blank" rel="noopener noreferrer">SemiAnalysis surveys next-generation logic and memory technologies</a></h3>
+    <p class="story-summary">SemiAnalysis published a VLSI 2026 roundup covering TSMC A16, Intel 18A P, Samsung SF2P, High NA EUV stitching, CFETs, and emerging NAND and DRAM approaches. The range is relevant to the manufacturing roadmap behind future AI infrastructure. The available feed description is brief and supports identifying the topics covered, but not declaring a process winner or assigning performance advantages. Readers seeking those comparisons should consult the full technical analysis.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>4 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-13T01:05:38Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank" rel="noopener noreferrer">Report: Seagate supply is sold out amid rising HDD prices</a></h3>
+<a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-fa8fea16a3155189a408.jpg" alt="Report: Seagate supply is sold out amid rising HDD prices" loading="lazy"></a>
+    <p class="story-summary">A Tom’s Hardware report highlighted on Hacker News says Seagate has sold out the following year’s hard drive supply and continues raising prices to test demand. The story drew substantial discussion, making storage availability an infrastructure issue worth watching alongside compute spending. The headline signals pressure on capacity planning and procurement budgets. It does not, by itself, establish how much of the shortage comes from AI workloads rather than other storage demand.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-13T03:53:26Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models" target="_blank" rel="noopener noreferrer">Practitioner report questions adherence to agent skill rules</a></h3>
+    <p class="story-summary">A practitioner article shared on Hacker News reports that Opus and Sonnet keep breaking written rules in skills. The issue is relevant to teams treating natural language instructions as operational controls for coding agents. The collected material provides the article title and discussion activity, rather than a complete experimental method. Readers should treat it as a reported reliability concern and examine the underlying examples before generalizing across models, prompts, or deployment settings.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent reliability</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-13T13:56:51Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them" target="_blank" rel="noopener noreferrer">Physics Today highlights the difficulty of measuring AI physics capability</a></h3>
+<a href="https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-94a28ed785ce658474df.png" alt="Physics Today highlights the difficulty of measuring AI physics capability" loading="lazy"></a>
+    <p class="story-summary">Physics Today’s article, surfaced on Hacker News, argues that AI capabilities in theoretical physics are outpacing attempts to measure them. The topic matters as scientific demonstrations create demand for evaluations that distinguish useful assistance from reliable discovery. The collected listing supplies the headline rather than detailed evidence or benchmark results. Its contribution to this edition is the evaluation question, not a claim that AI has solved any particular open physics problem.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Scientific AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-13T14:26:20Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md" target="_blank" rel="noopener noreferrer">A packing specification targets deterministic model torrent identifiers</a></h3>
+<a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-4b1e3c4f2bfb783b10b4.png" alt="A packing specification targets deterministic model torrent identifiers" loading="lazy"></a>
+    <p class="story-summary">A specification shared on Hacker News focuses on deterministic BitTorrent infohashes for open weight models. The topic connects model distribution with reproducible packaging: stable identifiers can make it easier to discuss whether distributed artifacts correspond to the intended package. The collected listing does not include the specification’s full algorithm or validation results. It is therefore a project to inspect for distribution workflows, rather than evidence of a broadly adopted interoperability standard.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Open models</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>12 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-11T19:24:29Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/sama/status/2131470192236515461" target="_blank" rel="noopener noreferrer">Sam Altman announces GPT-6.3 Astra</a></h3>
+<a href="https://x.com/sama/status/2131470192236515461" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-46f2a9dda4768b66a355.jpg" alt="Sam Altman announces GPT-6.3 Astra" loading="lazy"></a>
+    <p class="story-summary">Sam Altman announced GPT-6.3 Astra and said the model made its own launch video. The announcement is the most widely engaged launch post in this collection, making it a central development for readers tracking generative models. The video claim points toward creation workflows that combine coding and media generation, although this short announcement does not provide independent benchmark results or a detailed evaluation of production reliability.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Model launches</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-13T11:56:16Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Thom_Wolf/status/2132082170734731574" target="_blank" rel="noopener noreferrer">Microduck shows early autonomous grasping</a></h3>
+<a href="https://x.com/Thom_Wolf/status/2132082170734731574" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-8fb8d4bbef93b43a5a9d.jpg" alt="Microduck shows early autonomous grasping" loading="lazy"></a>
+    <p class="story-summary">Thomas Wolf shared an early Microduck robotics test and described autonomous grasping as a promising sign for the platform. His account highlights finding and following an object, walking toward it despite noisy bipedal motion, and coordinating the resulting manipulation task. The demonstration matters because useful robot behavior depends on linking perception, locomotion, and action. It remains an early test, with no broad success rate or deployment benchmark supplied in the post.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robotics</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-12T18:44:50Z">Dec 12</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/natolambert/status/2131822602456834290" target="_blank" rel="noopener noreferrer">Nathan Lambert argues open models enable safety research</a></h3>
+    <p class="story-summary">Nathan Lambert argues that access to open models in the near term is necessary for developing safer models over the longer term. He warns that banning them could undermine research that benefits both open and closed systems. This is a policy argument from a researcher, rather than a report of an enacted restriction. It frames model access as part of safety infrastructure and highlights the research costs that restrictions could impose.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI policy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-12T00:28:19Z">Dec 12</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/rasbt/status/2131546655342362767" target="_blank" rel="noopener noreferrer">A looped base model draws research attention</a></h3>
+<a href="https://x.com/rasbt/status/2131546655342362767" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-f0fb6b0090abcaed8b9c.jpg" alt="A looped base model draws research attention" loading="lazy"></a>
+    <p class="story-summary">Sebastian Raschka highlighted a base model release with a looped transformer architecture, describing 24 layers whose middle 12 are applied three times with shared weights. He also cited a mixture of experts configuration selecting eight of 128 experts. These details make the release relevant to researchers examining how repeated computation and sparse routing interact. The post describes architecture, but does not establish a general performance advantage over other model designs.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Model architecture</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-11T21:18:57Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Google/status/2131499000553472123" target="_blank" rel="noopener noreferrer">Google showcases Nano Banana 3 virtual worlds</a></h3>
+<a href="https://x.com/Google/status/2131499000553472123" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-fb18157888afc9dcf45c.jpg" alt="Google showcases Nano Banana 3 virtual worlds" loading="lazy"></a>
+    <p class="story-summary">Google shared examples of people using Nano Banana 3, beginning with a creator generating 360 degree virtual reality worlds. The showcase illustrates interest in taking image generation beyond individual flat pictures and into immersive presentation formats. It is useful as a creative workflow example, rather than a measured comparison with other tools. The short post does not specify interaction support, scene consistency metrics, or the production steps behind the highlighted result.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative media</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-11T13:09:59Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/hardmaru/status/2131375947815501914" target="_blank" rel="noopener noreferrer">Hitachi and Sakana AI cooperation targets security and sovereign AI</a></h3>
+<a href="https://x.com/hardmaru/status/2131375947815501914" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-02d0fbea1d5ab69b4f83.jpg" alt="Hitachi and Sakana AI cooperation targets security and sovereign AI" loading="lazy"></a>
+    <p class="story-summary">A report shared by David Ha describes cooperation between Hitachi and Sakana AI on security and sovereign AI, with industrial applications of domestically developed AI as the stated direction. The partnership is relevant to enterprise adoption because deployment requirements extend beyond model quality to control and security. The collected post is a brief report relay; it does not establish contract value, delivery dates, or quantified outcomes from the cooperation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI industry</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-10T19:51:12Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeDevs/status/2131114528100237504" target="_blank" rel="noopener noreferrer">Claude Approvals guidance emphasizes policy and observe mode</a></h3>
+<a href="https://x.com/ClaudeDevs/status/2131114528100237504" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-b18d1179324ea3cace81.jpg" alt="Claude Approvals guidance emphasizes policy and observe mode" loading="lazy"></a>
+    <p class="story-summary">Anthropic’s developer account explained how to configure Claude Approvals, currently described as a beta for Team and Enterprise plans. A policy file specifies which pull requests Claude may approve and who signs off. Teams can first run observe mode against real pull requests before enforcing the policy. That staged workflow is significant for organizations introducing automated review decisions, because it makes proposed behavior inspectable before the system is allowed to act.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agent governance</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>08</span><time datetime="2026-12-10T16:23:47Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeAI/status/2131062331207569431" target="_blank" rel="noopener noreferrer">Claude adds a unified product changelog</a></h3>
+<a href="https://x.com/ClaudeAI/status/2131062331207569431" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-f934d8b2849681f94228.jpg" alt="Claude adds a unified product changelog" loading="lazy"></a>
+    <p class="story-summary">Claude’s official account announced a changelog covering the Claude apps, Claude Code, and the Claude Platform in one place. Readers can filter entries by product or launch stage and subscribe through RSS. For teams managing dependencies on rapidly changing AI services, this provides a practical way to track changes across interfaces. The announcement concerns release visibility and monitoring; it does not itself introduce a new model capability or performance claim.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Developer tools</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>09</span><time datetime="2026-12-10T01:52:18Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AnimaAnandkumar/status/2130843012658077892" target="_blank" rel="noopener noreferrer">ITPEval broadens attention to theorem-proving ecosystems</a></h3>
+<a href="https://x.com/AnimaAnandkumar/status/2130843012658077892" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d6555641519677a48caa.jpg" alt="ITPEval broadens attention to theorem-proving ecosystems" loading="lazy"></a>
+    <p class="story-summary">Anima Anandkumar shared ITPEval for NeurIPS 2026 and connected the project to the growth of AI work around Lean following LeanDojo. Her post emphasizes that formal reasoning includes other ecosystems as well. The project is worth tracking as researchers examine how evaluation can extend beyond one proof environment. The collected announcement is incomplete, so it does not support claims about specific benchmark scores, covered systems, or comparative model rankings.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Formal reasoning</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>10</span><time datetime="2026-12-10T00:17:45Z">Dec 10</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/ClaudeDevs/status/2130819221160431840" target="_blank" rel="noopener noreferrer">Claude Managed Agents extends auto mode to custom tools</a></h3>
+<a href="https://x.com/ClaudeDevs/status/2130819221160431840" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-703ec861584fda209107.jpg" alt="Claude Managed Agents extends auto mode to custom tools" loading="lazy"></a>
+    <p class="story-summary">Anthropic’s developer account announced custom tool support for auto mode in Claude Managed Agents. The feature already reviewed built in and MCP tool calls before execution; applications now receive an evaluated_permission result for custom calls as well. This gives developers an explicit decision to consult before running a tool. The change is relevant to agent orchestration, while applications still need to implement execution behavior correctly around the returned permission result.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents and MCP</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>11</span><time datetime="2026-12-13T15:18:29Z">Dec 13</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/rasbt/status/2132133060837769481" target="_blank" rel="noopener noreferrer">Open-weight model lineage chart adds regional context</a></h3>
+<a href="https://x.com/rasbt/status/2132133060837769481" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d17512d48c517b0e3b7a.jpg" alt="Open-weight model lineage chart adds regional context" loading="lazy"></a>
+    <p class="story-summary">Sebastian Raschka shared a revised chart showing how open weight language models build on one another, now adding a United States, China, and Europe perspective. The visualization is relevant to debates about the international character of model development and reuse. Its value is in making relationships easier to inspect rather than ranking model quality. The accompanying post does not provide a quantitative measure of regional contributions or establish licensing compatibility between models.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Open models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>12</span><time datetime="2026-12-11T03:36:19Z">Dec 11</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/fchollet/status/2131231578026283418" target="_blank" rel="noopener noreferrer">François Chollet questions a simple compute-demand collapse thesis</a></h3>
+    <p class="story-summary">François Chollet challenged the view that AI compute demand is about to collapse, arguing that a handful of strongly committed entities drive much of the demand rather than thousands of finance teams independently calculating returns. His argument shifts attention from conventional enterprise purchasing to concentrated strategic spending. It is an interpretation of market incentives, not a measured demand forecast, and does not settle how financing constraints might affect future infrastructure commitments.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI infrastructure</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2026-12-13" data-counter-title="NO-FOMO issue 2026-12-13" defer></script>
+</body>
+</html>
