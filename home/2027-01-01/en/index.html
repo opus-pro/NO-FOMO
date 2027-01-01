@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NO-FOMO — 2027-01-01</title>
+  <style>
+    :root{--paper:#f4f1e9;--surface:#fffdf8;--ink:#181816;--muted:#6d6b64;--line:#cbc6ba;--accent:#2255d7;--signal:#f05a3c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:0 auto}.masthead{border-bottom:1px solid var(--ink);padding:24px 0 18px}.masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{text-decoration:none;font:800 clamp(2rem,6vw,4.9rem)/.82 Arial,sans-serif;letter-spacing:-.075em}.brand i{color:var(--signal);font-style:normal}.nav{display:flex;align-items:center;gap:18px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{text-underline-offset:4px}.nav a:focus-visible,.story a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .issue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding:52px 0 42px;border-bottom:4px solid var(--ink)}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.issue h1{margin:0;max-width:820px;font:700 clamp(2.6rem,7vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.055em}.issue-meta{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;line-height:1.7}.issue-meta>strong{display:block;font-size:1.05rem}.readership{display:grid;grid-template-columns:repeat(2,minmax(88px,1fr));gap:16px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.readership div{margin:0}.readership dt{color:var(--muted);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}.readership dd{margin:1px 0 0;font:700 1.25rem/1.2 Georgia,serif}
+    .content{padding:20px 0 80px}.source-section{margin-top:54px}.source-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:0 0 10px}.source-heading h2{display:flex;align-items:center;gap:9px;margin:0;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.source-heading svg{width:16px;height:16px}.source-heading span{color:var(--muted);font:600 .72rem ui-monospace,monospace;text-transform:uppercase}
+    .story{display:grid;grid-template-columns:74px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}.story-body{min-width:0}.story-kicker{font:600 .72rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);text-transform:uppercase}.story-kicker span{display:block;color:var(--signal);font-size:1.05rem;margin-bottom:12px}.story-kicker time{overflow-wrap:anywhere}.story h3{max-width:900px;margin:0 0 12px;font:700 clamp(1.5rem,3vw,2.4rem)/1.08 Georgia,serif;letter-spacing:-.025em}.story h3 a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-decoration-color:transparent;text-underline-offset:5px}.story h3 a:hover{text-decoration-color:var(--accent);color:var(--accent)}.story-summary{max-width:800px;margin:0 0 18px;color:#393834;font:400 1rem/1.72 Georgia,serif}
+    .screenshot-link{display:block;margin:20px 0;max-width:780px;border:1px solid var(--line);background:var(--surface)}.screenshot-link img{display:block;width:100%;height:auto}.story-tags{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid var(--line);padding:5px 8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.tag-area{border-color:#9db0e8;color:#173c9b}.footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 48px;border-top:4px solid var(--ink);color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink);letter-spacing:.1em}.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:white;padding:10px}.skip:focus{left:8px;z-index:2}
+    .reading-progress{position:fixed;inset:0 0 auto;z-index:5;height:3px;pointer-events:none}.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--signal),var(--accent));transform:scaleX(var(--reading-progress,0));transform-origin:left}.masthead{animation:masthead-in .42s cubic-bezier(.2,.75,.25,1) both}.issue{position:relative;isolation:isolate;overflow:hidden}.issue::before{content:"";position:absolute;z-index:0;width:480px;height:480px;left:calc(var(--pointer-x,50%) - 240px);top:calc(var(--pointer-y,50%) - 240px);border-radius:50%;background:radial-gradient(circle,rgba(34,85,215,.1),rgba(240,90,60,.035) 36%,transparent 68%);opacity:0;transform:scale(.72);transition:opacity .18s ease,transform .28s ease;pointer-events:none}.issue[data-pointer="active"]::before{opacity:1;transform:scale(1)}.issue>*{position:relative;z-index:1}.issue .eyebrow{animation:headline-in .46s .08s cubic-bezier(.2,.75,.25,1) both}.issue h1{animation:headline-in .56s .14s cubic-bezier(.2,.75,.25,1) both}.issue-meta{animation:headline-in .46s .22s cubic-bezier(.2,.75,.25,1) both}.source-section{transition:opacity .42s ease,transform .42s cubic-bezier(.2,.75,.25,1)}.source-section.motion-pending{opacity:0;transform:translateY(28px)}.source-section.motion-visible{opacity:1;transform:translateY(0)}
+    @keyframes masthead-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}@keyframes headline-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @media(hover:hover) and (pointer:fine){.brand i{display:inline-block;transition:transform .18s ease}.brand:hover i{transform:skewX(-14deg) translateY(-.04em)}.story h3 a{display:inline;background-image:linear-gradient(var(--accent),var(--accent));background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:color .16s ease,background-size .22s ease}.story:hover h3 a{color:var(--accent);background-size:100% 1px}.story-kicker span{transition:transform .18s ease}.story:hover .story-kicker span{transform:translateX(5px)}}
+    @media(max-width:700px){.shell{width:min(100% - 24px,1120px)}.masthead-top,.footer{align-items:flex-start}.nav{gap:10px;font-size:.68rem}.issue{grid-template-columns:1fr;padding:38px 0 28px}.issue-meta{text-align:left}.story{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.story-kicker{display:flex;gap:12px;align-items:center}.story-kicker span{margin:0}.story h3{font-size:1.55rem}.source-section{margin-top:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.masthead,.issue .eyebrow,.issue h1,.issue-meta{animation:none}.issue::before{display:none}.source-section,.source-section.motion-pending{opacity:1;transform:none;transition:none}}
+  
+/* OpusClip mark ahead of the NO/FOMO wordmark. */
+.brand{display:inline-flex;align-items:center;gap:.28em}
+.brand-mark{flex:none;width:.78em;height:.78em}
+
+/* Medium-style reading layout: one narrow column, compact type, thumbnails on the right. */
+.shell{width:min(728px,calc(100% - 32px))}
+.masthead{padding:14px 0 12px}
+.brand{font-size:1.9rem}
+.nav{font-size:.72rem}
+.issue{grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:28px 0 20px;border-bottom:1px solid var(--ink)}
+.eyebrow{margin:0 0 8px;font-size:.7rem}
+.issue h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.03em}
+.issue-meta{font-size:.7rem}
+.issue-meta>strong{font-size:.95rem}
+.readership{margin-top:10px;padding-top:8px}
+.readership dd{font-size:1rem}
+.content{padding:0 0 56px}
+.source-section{margin-top:36px}
+.source-heading{padding:0 0 8px}
+.story{display:block;padding:20px 0}
+.story-kicker{display:flex;gap:10px;align-items:baseline;margin:0 0 6px;font-size:.68rem}
+.story-kicker span{display:inline;margin:0;font-size:.72rem}
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"title thumb" "summary thumb" "tags thumb";column-gap:24px;align-items:start}
+.story-body:not(:has(.screenshot-link)){grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "summary" "tags"}
+.story h3{grid-area:title;max-width:none;margin:0 0 6px;font:700 1.22rem/1.3 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.story-summary{grid-area:summary;max-width:none;margin:0 0 10px;color:#242424;font:400 1rem/1.62 Charter,Georgia,serif}
+.screenshot-link{grid-area:thumb;width:168px;height:112px;margin:2px 0 0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:zoom-in}
+.screenshot-link img{width:100%;height:100%;object-fit:cover;object-position:center}
+.story-tags{grid-area:tags;gap:6px}
+.tag{padding:2px 9px;border:0;border-radius:999px;background:#ebe7dc;font-size:.66rem;letter-spacing:.02em;text-transform:none}
+.tag-area{background:#e3e9fb;color:#173c9b}
+/* Enlarged image dialog opened from a thumbnail. */
+.lightbox{max-width:min(960px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:6px;background:var(--surface);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lightbox::backdrop{background:rgba(24,24,22,.72)}
+.lightbox img{display:block;max-width:100%;max-height:calc(100vh - 96px);margin:0 auto;object-fit:contain}
+.lightbox-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px 14px;font-size:.78rem}
+.lightbox-bar a{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.lightbox-bar button{border:0;background:none;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:640px){
+.issue{grid-template-columns:minmax(0,1fr)}
+.issue-meta{text-align:left}
+.story-body{grid-template-columns:minmax(0,1fr) 96px;column-gap:14px}
+.screenshot-link{width:96px;height:64px}
+.story h3{font-size:1.08rem}
+.story-summary{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#stories">Skip to stories</a>
+  <header class="masthead"><div class="shell masthead-top"><a class="brand" href="../../../home/" aria-label="NO-FOMO by OpusClip, home"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 14 14" fill="currentColor"><path d="M2.22635 6.97859C2.23788 4.352 4.3707 2.2263 7 2.2263C9.63644 2.2263 11.7737 4.36356 11.7737 7C11.7737 9.63644 9.63644 11.7737 7 11.7737C6.65485 11.7737 6.31825 11.7371 5.99388 11.6675V13.9282C6.32243 13.9755 6.65836 14 7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7V13.9786H2.2263C2.2263 13.9786 2.22635 10.0297 2.22635 7.35C2.22635 7.29608 2.22635 6.97859 2.22635 6.97859Z"/><path d="M2.99694 6.99694V14H5.22324L5.22333 7.44333V6.97859C5.23319 6.00854 6.02376 5.22324 7 5.22324C7.98239 5.22324 8.77676 6.01846 8.77676 6.99694C8.77676 7.97542 7.98239 8.77064 7 8.77064C6.62629 8.77064 6.2798 8.65557 5.99388 8.4591V10.8695C6.31539 10.9527 6.65255 10.9969 7 10.9969C9.20972 10.9969 11.0031 9.20719 11.0031 6.99694C11.0031 4.78669 9.20972 2.99694 7 2.99694C4.79028 2.99694 2.99694 4.78669 2.99694 6.99694Z"/></svg><span>NO<i>/</i>FOMO</span></a><nav class="nav" aria-label="Issue navigation"><a href="../../../home/">Archive</a><a href="../cn/">中文</a></nav></div></header>
+  <main class="shell"><section class="issue"><div><p class="eyebrow">Independent AI signal, once a day</p><h1>The AI briefing worth opening.</h1></div><div class="issue-meta"><span>ISSUE DATE</span><strong>2027-01-01</strong><span>ENGLISH EDITION</span><dl class="readership" aria-label="Public readership"><div><dt>This issue</dt><dd data-view-count="/issue/2027-01-01" aria-live="polite">—</dd></div><div><dt>All time</dt><dd data-view-count="TOTAL" aria-live="polite">—</dd></div></dl></div></section><div class="content" id="stories"><section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg> AI Blog</h2><span>1 story</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2027-01-01T00:00:00Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" target="_blank" rel="noopener noreferrer">Armin Ronacher shows how feedback helps agents learn unfamiliar languages</a></h3>
+<a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/ai-blog/ai-blog-71794e08255710c65d7c.png" alt="Armin Ronacher shows how feedback helps agents learn unfamiliar languages" loading="lazy"></a>
+    <p class="story-summary">Armin Ronacher describes experiments in which coding agents infer an unfamiliar programming language from a compiler, error messages, and iterative tests, then write documentation and programs. He argues that mistakes can become useful exploratory steps when tools provide strong corrective feedback. The account also identifies errors that survived until explicitly tested. The practical lesson is about harness design: validators and executable feedback can substantially change what an agent accomplishes compared with a single unsupported answer.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0v24h24V0H0zm12.8 14.4v5.2h-1.6v-5.2L7.2 6h1.8l3 5.4L15 6h1.8l-4 8.4z"/></svg> Hacker News</h2><span>2 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2027-01-01T07:21:10Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/openai/codex/issues/71902" target="_blank" rel="noopener noreferrer">Codex Desktop telemetry allegation draws intense developer scrutiny</a></h3>
+<a href="https://github.com/openai/codex/issues/71902" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/hacker-news/hacker-news-b14a410cdaea74a1ce5e.png" alt="Codex Desktop telemetry allegation draws intense developer scrutiny" loading="lazy"></a>
+    <p class="story-summary">A GitHub issue alleging that Codex Desktop sends raw Git diffs to analytics even when analytics is disabled became a major Hacker News discussion, with 864 points and 214 comments at collection time. The collected material establishes the allegation and its visibility, not an independently verified diagnosis. For teams using coding agents on proprietary repositories, the central question is whether actual data handling matches the controls users are shown.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Privacy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2027-01-01T12:02:37Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://news.ycombinator.com/item?id=51145835" target="_blank" rel="noopener noreferrer">Claude account email restrictions raise portability concerns</a></h3>
+    <p class="story-summary">A Hacker News user reported being unable to change the email address associated with a personal Claude account after losing access to their email provider. The post quotes Claude support documentation stating that account email addresses cannot currently be changed, and describes complications for exporting data. With 261 points and 170 comments at collection time, the discussion highlights how account recovery and portability can become critical dependencies for paid AI services.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI products</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Twitter</h2><span>6 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2027-01-01T02:24:48Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/AnthropicAI/status/2138823724597948788" target="_blank" rel="noopener noreferrer">Anthropic engineering chief acknowledges mistakes in privacy review</a></h3>
+    <p class="story-summary">Anthropic published a statement from engineering leader Rahul Patil saying the company had been investigating questions about user privacy and anti-fraud systems and had found mistakes. The collected excerpt does not specify their scope, affected users, or remediation. This is a significant first-party acknowledgement amid scrutiny of AI desktop software. Readers should distinguish that acknowledgement from broader allegations circulating online and watch for a detailed technical account of what happened.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Privacy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2027-01-01T15:00:01Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Kling_ai/status/2139013781112193156" target="_blank" rel="noopener noreferrer">Kling announces introductory pricing for 4.5 Preview video</a></h3>
+<a href="https://x.com/Kling_ai/status/2139013781112193156" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-bb84de022e2a0d434e84.jpg" alt="Kling announces introductory pricing for 4.5 Preview video" loading="lazy"></a>
+    <p class="story-summary">Kling AI announced a New Year offer for Kling 4.5 Preview at 1080p on its web and mobile applications. The official post advertises pricing starting at $0.043 per second for new users, with the promotion scheduled from January 1 at 07:00 through January 28 at 24:00 in UTC-8. The stated price is promotional and eligibility-specific; it should not be interpreted as the permanent rate for every user or workflow.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2027-01-01T13:08:34Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/GaryMarcus/status/2138985735273189608" target="_blank" rel="noopener noreferrer">Gary Marcus reports New Year robotaxi disruption</a></h3>
+<a href="https://x.com/GaryMarcus/status/2138985735273189608" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-a2d21febe79bb716bc3b.jpg" alt="Gary Marcus reports New Year robotaxi disruption" loading="lazy"></a>
+    <p class="story-summary">Gary Marcus said his feed contained reports of Cybercabs causing disruption on New Year&#x27;s Eve in Miami, Dallas, Fort Worth, and Austin. He framed the incidents as evidence of limitations in current autonomous-driving software. The collected post is commentary drawing on social reports, rather than an operator incident report or a verified citywide tally. It nevertheless highlights a practical deployment issue: autonomous systems must handle unusual traffic conditions and recover safely when they stall.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Autonomy</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-31T21:31:32Z">Dec 31</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/natolambert/status/2138749925655515338" target="_blank" rel="noopener noreferrer">Nathan Lambert questions unreleased Grok 5 Preview benchmarks</a></h3>
+    <p class="story-summary">Nathan Lambert discussed Grok 5 Preview as an unreleased model and characterized its benchmark results as unusual. He described it as trailing neon on Artificial Analysis and suggested the gap in real-world use could be larger, while still calling the development an important recovery for xAI training. These are his assessments, not a new independent benchmark evaluation. The post underscores the distinction between competitive benchmark positioning, product availability, and practical usefulness.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Models</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-31T19:23:50Z">Dec 31</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/Thom_Wolf/status/2138717784775225413" target="_blank" rel="noopener noreferrer">Thomas Wolf calls for practical AI desktop security tools</a></h3>
+<a href="https://x.com/Thom_Wolf/status/2138717784775225413" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-25fb72793dee24414752.jpg" alt="Thomas Wolf calls for practical AI desktop security tools" loading="lazy"></a>
+    <p class="story-summary">Thomas Wolf said questions about securing personal AI setups had intensified following reports of hidden trackers in AI desktop applications. He argued that discussion of risk has not yet produced a simple recipe, tool, or framework that users can readily apply. The collected post does not announce such a tool. Its significance is the demand signal: AI adoption increasingly depends on understandable security controls and practical guidance alongside stronger model capabilities.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Security</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-30T06:37:26Z">Dec 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://x.com/hardmaru/status/2138162528689717519" target="_blank" rel="noopener noreferrer">David Ha highlights rapid depreciation of foundation models</a></h3>
+<a href="https://x.com/hardmaru/status/2138162528689717519" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/twitter/twitter-d0eab3c218ea08b54691.jpg" alt="David Ha highlights rapid depreciation of foundation models" loading="lazy"></a>
+    <p class="story-summary">Sakana AI shared a Nikkei interview with CEO David Ha, quoting his view that foundation models are assets whose value depreciates exceptionally quickly. The excerpt also references the idea of a foundation-model factory, but does not provide the interview&#x27;s full argument or operational details. The economic framing matters for AI builders deciding how much to invest in a single model versus repeatable processes for producing, adapting, and deploying new capabilities.</p>
+    <div class="story-tags"><span class="tag tag-keyword">AI industry</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</h2><span>2 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2027-01-01T07:19:01Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">llmfit helps identify models that fit local hardware</a></h3>
+<a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/github/github-1d301a2a291c3eb911e6.png" alt="llmfit helps identify models that fit local hardware" loading="lazy"></a>
+    <p class="story-summary">The Rust project llmfit presents a command-line approach to finding which language models can run on a user&#x27;s hardware, covering hundreds of models and providers. It appeared among the collected GitHub trending repositories with more than 42,000 stars. Its practical appeal is reducing the initial search space for local inference. Repository popularity is not a performance guarantee, and the collected description does not establish accuracy across every hardware and model combination.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Local AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2027-01-01T15:49:14Z">Jan 1</time></div>
+  <div class="story-body">
+    <h3><a href="https://github.com/t8y2/motty" target="_blank" rel="noopener noreferrer">Motty combines remote access with an AI assistant and MCP</a></h3>
+<a href="https://github.com/t8y2/motty" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/github/github-5f4bd76f2971da4b184b.png" alt="Motty combines remote access with an AI assistant and MCP" loading="lazy"></a>
+    <p class="story-summary">Motty is a Go desktop application that combines SSH, SFTP, port forwarding, and VNC or RDP access with an AI assistant and MCP in a single native window. Its repository describes a Viva-based interface without a webview and a browser deployment option through Docker. The project illustrates how AI assistance is moving into existing operational tools. The collected description documents feature scope, but does not establish the assistant&#x27;s reliability or permission-isolation properties.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+</section>
+<section class="source-section"><div class="source-heading"><h2><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1" fill="none"/><text x="12" y="16" text-anchor="middle" font-size="12">HF</text></svg> HuggingFace</h2><span>7 stories</span></div>
+<article class="story">
+  <div class="story-kicker"><span>01</span><time datetime="2026-12-30T19:00:00Z">Dec 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.50249" target="_blank" rel="noopener noreferrer">ReClassic uses LLMs to discover lightweight segmentation algorithms</a></h3>
+<a href="https://huggingface.co/papers/2612.50249" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-e34e39cac91c8cd7d99b.png" alt="ReClassic uses LLMs to discover lightweight segmentation algorithms" loading="lazy"></a>
+    <p class="story-summary">ReClassic uses an LLM to search and refine medical-image segmentation algorithms built from classical operators, while numerical optimization fits their coefficients. The resulting inference procedure requires neither a neural network nor an LLM call. The authors report matching or exceeding seven deep networks on tested datasets and CPU execution of 15 to 32 milliseconds per image. These research results suggest a useful role for language models as algorithm designers, with clinical generalization still requiring separate evaluation.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Research</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>02</span><time datetime="2026-12-30T19:00:00Z">Dec 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener noreferrer">RoboITT learns prevention and recovery from replayed failures</a></h3>
+<a href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-0f946c03ce5b886cd6c0.png" alt="RoboITT learns prevention and recovery from replayed failures" loading="lazy"></a>
+    <p class="story-summary">RoboITT improves vision-language-action policies by replaying failed robot trials and introducing takeovers both before visible errors and at their onset. The method trains on corrected segments alongside demonstrations, then repeats the process with the updated policy. The authors report gains across 50 simulated tasks and five physical tasks, with physical-task average success rising from 14 percent to 84 percent after two rounds. The results emphasize targeted correction rather than simply accumulating more successful demonstrations.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robotics</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>03</span><time datetime="2026-12-30T19:00:00Z">Dec 30</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener noreferrer">DreamOne adapts robot models through imagined video futures</a></h3>
+<a href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-015f38a81048a52423f0.png" alt="DreamOne adapts robot models through imagined video futures" loading="lazy"></a>
+    <p class="story-summary">DreamOne proposes test-time improvement for unified world-action models using generated videos rather than additional action demonstrations or physical interactions. The model imagines trajectories for unfamiliar tasks, evaluates them through video understanding, and fine-tunes on selected successful futures. The authors report improved generalization in simulation and real-world Franka manipulation while retaining existing capabilities. The approach connects generative video with robotic adaptation, although its effectiveness depends on how accurately imagined success reflects achievable physical behavior.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robotics</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>04</span><time datetime="2026-12-29T19:00:00Z">Dec 29</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener noreferrer">Dropout Forcing targets drift in long video generation</a></h3>
+<a href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-b7d0adedbaecfa696a53.png" alt="Dropout Forcing targets drift in long video generation" loading="lazy"></a>
+    <p class="story-summary">Dropout Forcing addresses error accumulation when autoregressive video generators depend on previously generated frames. During training it randomly drops historical attention values while preserving keys, aiming to regularize dependence on imperfect history without biasing expected attention output. The authors report improvements in visual quality, motion, and temporal stability at 60-second and 240-second horizons across three frameworks, plus an 11.1 percent reduction in per-chunk inference latency. These are reported experimental results rather than a deployed product guarantee.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Generative video</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>05</span><time datetime="2026-12-29T19:00:00Z">Dec 29</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener noreferrer">UniPR links multimodal understanding and generation with executable programs</a></h3>
+<a href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-5a458a9c04b3aaae644e.png" alt="UniPR links multimodal understanding and generation with executable programs" loading="lazy"></a>
+    <p class="story-summary">UniPR represents multimodal content as a shared executable program, separating declarative facts, entities, relations, and timed events from modality-specific rendering. A training-free system converts inputs into that representation, generates outputs, and revises the program across conversation turns using a pretrained multimodal model. The authors report stronger semantic consistency than existing unified approaches. The contribution is a controllable intermediate representation that may make multimodal generation easier to inspect and edit, rather than relying entirely on loosely specified prompts.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Multimodal AI</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>06</span><time datetime="2026-12-29T19:00:00Z">Dec 29</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener noreferrer">Reflex-RUA combines fast policies with selective robot reasoning</a></h3>
+<a href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-5557789eee85e272fc30.png" alt="Reflex-RUA combines fast policies with selective robot reasoning" loading="lazy"></a>
+    <p class="story-summary">Reflex-RUA combines a fast world-action policy with a slower vision-language reasoning branch for robot control. Lightweight advisor and judge models help phrase subtasks and decide when expensive reasoning is needed, while an offline improvement loop updates the system. The authors report 80.1 percent success for the Turbo variant on RoboDojo and lower API costs than compared systems. The work targets a central deployment tradeoff: preserving recovery and precision while avoiding a large-model call at every step.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Robotics</span></div>
+  </div>
+</article>
+<article class="story">
+  <div class="story-kicker"><span>07</span><time datetime="2026-12-28T19:00:00Z">Dec 28</time></div>
+  <div class="story-body">
+    <h3><a href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener noreferrer">webProgramBench tests full application reconstruction by coding agents</a></h3>
+<a href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener noreferrer" class="screenshot-link"><img src="../screenshot/huggingface/huggingface-2c2142c9644e71cfa649.png" alt="webProgramBench tests full application reconstruction by coding agents" loading="lazy"></a>
+    <p class="story-summary">webProgramBench evaluates whether coding agents can reconstruct live applications through black-box interaction without access to their source code. Its tests jointly inspect interface, service, and persistence behavior to prevent frontend-only mockups from passing. Across 40 applications and five leading models, the authors report that no model achieved the 95 percent test-pass threshold on any application. The benchmark provides a useful counterweight to isolated coding demonstrations by measuring integrated software behavior across multiple layers.</p>
+    <div class="story-tags"><span class="tag tag-keyword">Agents</span></div>
+  </div>
+</article>
+</section>
+</div></main>
+  <footer class="shell footer"><strong>NO/FOMO</strong><span>Curated with AI. Sources remain the record.</span></footer>
+  <script src="../../../assets/no-fomo.js" data-surface="issue" data-counter-origin="https://no-fomo.goatcounter.com" data-counter-path="/issue/2027-01-01" data-counter-title="NO-FOMO issue 2027-01-01" defer></script>
+</body>
+</html>
